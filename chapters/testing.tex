@@ -1,0 +1,490 @@
+\chapter{Testing and sustainability plan}
+
+\section{Requirements/specifications-based system level test cases}
+
+% Table 6.1
+\begin{table}[htbp]
+\centering
+\caption{System Requirements Specification}
+\label{tab:system_requirements}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|p{3cm}|p{6cm}|p{2cm}|p{5cm}|}
+\hline
+\textbf{Requirement ID} & \textbf{Requirement Statement} & \textbf{Must / Want} & \textbf{Description} \\
+\hline
+R-Auth-01 &
+Provide role-based access for patients, doctors, and admin. &
+Must &
+Ensures users are redirected to role-specific dashboards. \\
+\hline
+R-Doctor-01 &
+Doctors can define their consultation time slots. &
+Must &
+Enables doctors to manage their availability dynamically. \\
+\hline
+R-Patient-01 &
+Patients can  book appointments only within available doctor slots. &
+Must &
+Prevents appointment conflicts and invalid bookings. \\
+\hline
+R-Patient-03 &
+Patients can  upload their medical records . &
+Must &
+Enables digital storage and management of patient documents. \\
+\hline
+R-Doctor-02 &
+Restrict access to patient medical records to authorized doctors only. &
+Must &
+Maintains privacy of medical data. \\
+\hline
+R-Doctor-03 &
+Doctors can create digital prescriptions. &
+Must &
+Enables accurate and paperless prescription management. \\
+\hline
+R-Auth-02 &
+The system shall prevent unauthorized access to restricted system features and data. &
+Must &
+Protects sensitive medical and administrative information from unauthorized users. \\
+\hline
+R-AI-01 &
+The system shall generate a summarized medical report from uploaded patient medical records using an AI-based engine. &
+Want &
+Provides AI-assisted insights to help doctors and patients quickly understand key medical information. \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Project Name}} & \multicolumn{5}{p{10.5cm}|}{MediHub} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Module Name}} & \multicolumn{5}{p{10.5cm}|}{User Authentication} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Created By}} & \multicolumn{5}{p{10.5cm}|}{Ayesha Labiba} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Reviewed By}} & \multicolumn{5}{p{10.5cm}|}{Dipika Nath, Samonwita Sarker} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Creation}} & \multicolumn{5}{p{10.5cm}|}{15-01-2026} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Review}} & \multicolumn{5}{p{10.5cm}|}{17-01-2026} \\
+\hline
+\textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
+\hline
+TC-Auth-01 & User Registration with Role & 
+\begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
+\item Go to Registration Page
+\item Enter credentials
+\item Select role 
+\item Click Register
+\item Verify email
+\end{enumerate} &
+Register
+-Page.tsx
+Email
+
+Password
+
+Role
+ & 
+Account created and verification email sent & 
+As Expected & 
+Passed \\
+\hline
+TC-Auth-02 & Login \& Role-Based Redirection & 
+\begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
+\item Open Login Page
+\item Enter valid credentials
+\item Click Login
+\end{enumerate} &
+LoginPage.tsx
+Email
+Password
+ & 
+Redirected to Admin Dashboard /Doctor Dasboard /Patient Doashboard as per registered role & 
+As Expected & 
+Passed \\
+\hline
+\end{tabular}
+\caption{Requirements/specifications-based system level test cases}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Project Name}} & \multicolumn{5}{p{10.5cm}|}{MediHub} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Module Name}} & \multicolumn{5}{p{10.5cm}|}{Doctor Availibility Management} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Created By}} & \multicolumn{5}{p{10.5cm}|}{Ayesha Labiba} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Reviewed By}} & \multicolumn{5}{p{10.5cm}|}{Dipika Nath, Samonwita Sarker} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Creation}} & \multicolumn{5}{p{10.5cm}|}{15-01-2026} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Review}} & \multicolumn{5}{p{12.5cm}|}{17-01-2026} \\
+\hline
+\textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
+\hline
+TC-Doc-01 & Add Consultation Slot & 
+\begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
+\item Login as Doctor
+\item Open availability.tsx
+\item Click "Add Time Slot"
+\item Enter day \& time
+\item Save
+\end{enumerate} &
+Availibility.tsx
+Day
+
+Start
+
+End
+
+ & 
+Slot added successfully & 
+As Expected & 
+Passed \\
+\hline
+\end{tabular}
+\caption{Requirements/specifications-based system level test cases}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Project Name}} & \multicolumn{5}{p{10.5cm}|}{MediHub} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Module Name}} & \multicolumn{5}{p{10.5cm}|}{Appointment Management} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Created By}} & \multicolumn{5}{p{10.5cm}|}{Ayesha Labiba} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Reviewed By}} & \multicolumn{5}{p{10.5cm}|}{Dipika Nath, Samonwita Sarker} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Creation}} & \multicolumn{5}{p{10.5cm}|}{15-01-2026} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Review}} & \multicolumn{5}{p{10.5cm}|}{17-01-2026} \\
+\hline
+\textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
+\hline
+TC-Pat-01 & Book Available Slot & 
+\begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
+
+\item Open 'Schedule Appointment'page
+\item Select available slot
+\item Confirm booking
+\end{enumerate} &
+SlotPage.tsx
+Doctor
+Date
+Time
+ & 
+Appointment booked successfully & 
+As Expected & 
+Passed \\
+\hline
+TC-Pat-03 & Concurrent Booking & 
+Multiple patients attempt booking same slot simultaneously &
+SlotPage.tsx
+ & 
+Only one booking allowed & 
+As Expected & 
+Passed \\
+\hline
+\end{tabular}
+\caption{Requirements/specifications-based system level test cases}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Project Name}} & \multicolumn{5}{p{10.5cm}|}{MediHub} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Module Name}} & \multicolumn{5}{p{10.5cm}|}{Medical Record Management} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Created By}} & \multicolumn{5}{p{10.5cm}|}{Ayesha Labiba} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Reviewed By}} & \multicolumn{5}{p{10.5cm}|}{Dipika Nath, Samonwita Sarker} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Creation}} & \multicolumn{5}{p{10.5cm}|}{15-01-2026} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Review}} & \multicolumn{5}{p{10.5cm}|}{17-01-2026} \\
+\hline
+\textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
+\hline
+TC-Rec-01 & Upload Medical Record & 
+\begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
+
+\item Open Medical Records
+\item Upload file
+
+\end{enumerate} &
+MedicalRecord
+  -Page.tsx    
+
+File
+Category
+ & 
+Record uploaded and stored securely & 
+As Expected & 
+Passed \\
+\hline
+TC-Rec-02 & Doctor Views Assigned Patient Record & 
+\begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
+\item Open patient list
+\item Select a Patient profile
+\end{enumerate} &
+MedicalRecord
+-page.tsx
+ & 
+Record visible & 
+As Expected & 
+Passed \\
+\hline
+\end{tabular}
+\caption{Requirements/specifications-based system level test cases}
+\end{table}
+\begin{table}[htbp]
+\centering
+\begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Project Name}} & \multicolumn{5}{p{10.5cm}|}{MediHub} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Module Name}} & \multicolumn{5}{p{10.5cm}|}{AI Summary Generation} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Created By}} & \multicolumn{5}{p{10.5cm}|}{Ayesha Labiba} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Reviewed By}} & \multicolumn{5}{p{10.5cm}|}{Dipika Nath, Samonwita Sarker} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Creation}} & \multicolumn{5}{p{10.5cm}|}{15-01-2026} \\
+\hline
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Review}} & \multicolumn{5}{p{10.5cm}|}{17-01-2026} \\
+\hline
+\textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
+\hline
+TC-AI-01 & Generate AI Summary & 
+\begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
+\item Select Medical Record
+\item Click "Generate Summary"
+\end{enumerate} &
+MedicalRecord
+-Page.tsx
+ & 
+AI-generated summary displayed & 
+As Expected & 
+Passed \\
+\hline
+\end{tabular}
+\caption{Requirements/specifications-based system level test cases}
+\end{table}
+
+\section{Traceability of test cases to use cases}
+
+\begin{table}[h!]
+    \centering
+    \caption{Traceability of test cases to use cases}
+    \footnotesize
+    \begin{tabular}{|c|c|c|c|c|c|c|c|}
+        \hline
+        \multirow{2}{*}{\textbf{\begin{tabular}{c}Test\\Case ID\end{tabular}}} & \multicolumn{7}{c|}{\textbf{Requirement ID}} \\
+        \cline{2-8}
+         & \textbf{\begin{tabular}{c}R-Auth\\-01\end{tabular}} & \textbf{\begin{tabular}{c}R-Auth\\-02\end{tabular}} & \textbf{\begin{tabular}{c}R-Doc\\-01\end{tabular}} & \textbf{\begin{tabular}{c}R-Doc\\-02\end{tabular}} & \textbf{\begin{tabular}{c}R-Pat\\-01\end{tabular}} & \textbf{\begin{tabular}{c}R-Pat\\-03\end{tabular}} & \textbf{\begin{tabular}{c}R-AI\\-01\end{tabular}} \\
+        \hline
+        TC-Auth-01 & \checkmark & & & & & & \\
+        \hline
+        TC-Auth-02 & & \checkmark & & & & & \\
+        \hline
+        TC-Doc-01 & & & \checkmark & & & & \\
+        \hline
+        TC-Doc-02 & & & & \checkmark & & & \\
+        \hline
+        TC-Pat-01 & & & & & \checkmark & & \\
+        \hline
+        TC-Pat-03 & & & & & & \checkmark & \\
+        \hline
+        TC-AI-01 & & & & & & & \checkmark \\
+        \hline
+    \end{tabular}
+\end{table}
+\section{Techniques used for test generation}
+
+\section{Assessment of the goodness of the test suite}
+
+\section{Application Programming Interface (API)}
+
+This section presents the key API endpoints and their corresponding responses used in the system.
+
+% -------- Login API --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/login1.png}
+    \caption{POST /auth/login – User login API endpoint}
+    \label{fig:api-auth-login-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/login2.png}
+    \caption{POST /auth/login – API response after successful authentication}
+    \label{fig:api-auth-login-response}
+\end{figure}
+
+% -------- Email Verification --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/verification mail.png}
+    \caption{POST /auth/verify-email – Email verification endpoint}
+    \label{fig:api-auth-verify-email}
+\end{figure}
+
+% -------- Appointments (GET) --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/appointment1.png}
+    \caption{GET /firestore/appointments – Retrieve list of appointments endpoint}
+    \label{fig:api-appointments-list-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/appointment1.1.png}
+    \caption{GET /firestore/appointments – API response containing appointment data}
+    \label{fig:api-appointments-list-response}
+\end{figure}
+
+% -------- Create Appointment (POST) --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/create appointment.png}
+    \caption{POST /firestore/appointments – Create appointment API endpoint}
+    \label{fig:api-appointments-create-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/create appointment1.png}
+    \caption{POST /firestore/appointments – API response after appointment creation}
+    \label{fig:api-appointments-create-response}
+\end{figure}
+
+% -------- Get Appointment Details --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/get apt .png}
+    \caption{GET /firestore/appointments/{id} – Appointment details retrieval endpoint}
+    \label{fig:api-appointments-details-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/get apt 1.png}
+    \caption{GET /firestore/appointments/{id} – API response for appointment details}
+    \label{fig:api-appointments-details-response}
+\end{figure}
+
+% -------- Doctor Availability --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/get doc availability .png}
+    \caption{GET /firestore/availability – Doctor availability retrieval endpoint}
+    \label{fig:api-availability-list-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/get doc availability 1.png}
+    \caption{GET /firestore/availability – API response with available time slots}
+    \label{fig:api-availability-list-response}
+\end{figure}
+
+% -------- Add Time Slot --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/add time slot 1.png}
+    \caption{POST /firestore/availability – Add doctor availability time slot endpoint}
+    \label{fig:api-availability-create-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/add time slot 2.png}
+    \caption{POST /firestore/availability – API response after adding time slot}
+    \label{fig:api-availability-create-response}
+\end{figure}
+
+% -------- Delete Appointment --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/del apt full.png}
+    \caption{DELETE /firestore/appointments/{id} – Appointment deletion endpoint}
+    \label{fig:api-appointments-delete-endpoint}
+\end{figure}
+
+% -------- Create Prescription --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/create prescription.png}
+    \caption{POST /firestore/prescriptions – Create prescription API endpoint}
+    \label{fig:api-prescription-create-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/create prescription 1.png}
+    \caption{POST /firestore/prescriptions – API response after prescription creation}
+    \label{fig:api-prescription-create-response}
+\end{figure}
+
+% -------- Medical Records --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/list medical report 1.png}
+    \caption{GET /firestore/medical\_records – Medical records listing endpoint}
+    \label{fig:api-medical-records-list-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/list medical report 2.png}
+    \caption{GET /firestore/medical\_records – API response with medical record data}
+    \label{fig:api-medical-records-list-response}
+\end{figure}
+
+% -------- Billing --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/list bill.png}
+    \caption{GET /firestore/bills – Retrieve billing records endpoint}
+    \label{fig:api-bills-list-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/list bill 1.png}
+    \caption{GET /firestore/bills – API response containing bill information}
+    \label{fig:api-bills-list-response}
+\end{figure}
+
+% -------- Notifications --------
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/notification.png}
+    \caption{GET /firestore/notifications – User notification retrieval endpoint}
+    \label{fig:api-notifications-list-endpoint}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{swagger ui ss/notification1.png}
+    \caption{GET /firestore/notifications – API response containing notifications}
+    \label{fig:api-notifications-list-response}
+\end{figure}
+
+\section{Sustainability Plan}
+\subsection{Scalability}
+\subsection{Flexibility / Customization}

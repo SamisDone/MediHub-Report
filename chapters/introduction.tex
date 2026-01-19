@@ -1,0 +1,166 @@
+\chapter{Introduction}
+
+In today's healthcare landscape, hospitals face significant challenges in managing patient information, coordinating care, and maintaining efficient operations. Medical staff often struggle with fragmented record systems, time-consuming manual processes, and difficulty accessing comprehensive patient histories during critical decision-making moments. Doctors spend valuable consultation time reviewing lengthy medical records, nurses manage appointments through paper-based systems, and administrative staff handle billing through disconnected software tools.
+
+To address these challenges, the \textbf{\titleP} has been proposed as a comprehensive digital solution for \textbf{\clientName}. This system allows hospitals to manage all operations through a unified platform—from patient registration and appointment scheduling to medical record management and billing. By integrating features such as an intuitive dashboard, real-time appointment booking, comprehensive medical record storage, automated billing, and most importantly, an \textbf{AI-driven patient record summarizer}, the platform aims to revolutionize hospital operations and enhance patient care quality.
+
+\section{Goals and Objectives of the project}
+The main goal of the \textbf{\titleP} is to provide healthcare facilities with a comprehensive, intelligent, and efficient digital platform for managing all hospital operations while improving patient care through AI-assisted clinical decision support. 
+
+\paragraph{Objectives}
+\begin{itemize}
+    \item To digitalize and centralize all hospital data management processes.
+    \item To reduce manual paperwork and redundant administrative tasks.
+    \item To provide doctors with AI-generated patient summaries for faster clinical decisions.
+    \item To streamline appointment scheduling and reduce patient wait times.
+    \item To automate billing generation and payment processing.
+    \item To maintain secure, accessible, and comprehensive medical records.
+    \item To enhance coordination between patients, doctors, and administrative staff.
+    \item To improve overall patient satisfaction and healthcare delivery efficiency.
+\end{itemize}
+
+\section{Scope of the work}
+The project focuses on developing a comprehensive web-based hospital management platform that serves three primary user groups: patients, doctors, and administrators. The system manages the complete patient journey from registration through consultation to billing, while providing administrative oversight and AI-enhanced clinical support.
+
+\subsection{Current situation and context}
+Currently, most hospitals, including \clientName, operate with fragmented systems—separate software for appointments, another for billing, paper-based medical records, and manual prescription writing. This leads to:
+\begin{itemize}
+    \item \textbf{Time waste}: Doctors spend 15-20 minutes per patient reviewing scattered medical histories.
+    \item \textbf{Data loss}: Paper records are easily misplaced or damaged.
+    \item \textbf{Errors}: Manual processes increase the risk of prescription and billing errors.
+    \item \textbf{Inefficiency}: Redundant data entry across multiple systems.
+    \item \textbf{Poor coordination}: Lack of real-time information sharing between departments.
+    \item \textbf{Patient dissatisfaction}: Long wait times and confusing billing processes.
+\end{itemize}
+The proposed AI-Powered HMS addresses these issues by creating a unified platform where all hospital operations are integrated, automated, and enhanced with artificial intelligence. The AI summarization feature specifically tackles the problem of information overload by condensing years of medical history into actionable clinical insights.
+
+\subsection{Competing products (available in market)}
+The healthcare IT market in Bangladesh has seen significant growth in recent years, with both international and local solutions competing for market share. Understanding the competitive landscape helps position our AI-Powered HMS effectively.
+
+\subsubsection*{International Direct Competitors}
+\begin{itemize}
+    \item \textbf{Epic Systems}: Enterprise-level HMS used by large hospitals globally. It is extremely expensive (\$500K+ implementation) and complex, requiring extensive training. Not affordable for most Bangladeshi hospitals.
+    \item \textbf{Cerner (Oracle Health)}: Comprehensive but costly solution (\$300K+) primarily for hospital chains. Used by a few premium hospitals in Dhaka but prohibitively expensive for mid-sized facilities.
+    \item \textbf{Practo}: Popular in South Asia including Bangladesh, focuses primarily on appointment booking and doctor discovery. It lacks comprehensive HMS features and AI capabilities.
+    \item \textbf{Zoho Creator HMS}: Customizable platform requiring significant technical setup. Used by some Bangladeshi clinics but needs continuous IT support.
+    \item \textbf{OpenMRS}: Open-source solution with limited AI capabilities and requires technical expertise. Used by some NGO-run health facilities in Bangladesh but lacks a modern UI.
+\end{itemize}
+
+\subsubsection*{Bangladeshi Direct Competitors}
+\begin{itemize}
+    \item \textbf{Doctorola}: Local appointment booking platform popular in Dhaka and Chattogram. Focuses only on appointment scheduling, lacks comprehensive HMS features like billing or AI integration.
+    \item \textbf{Shastho Sheba}: Government-backed digital health platform providing basic appointment and record services. Limited adoption due to poor UX and lack of advanced features.
+    \item \textbf{Maya Apa (Maya)}: AI-powered health chatbot for symptom checking and health advice. Popular among Bangladeshi users but focuses on patient-side consultation rather than hospital management.
+    \item \textbf{HealthBuddy Bangladesh}: Telemedicine platform with basic appointment booking. Limited to video consultations and lacks comprehensive hospital operations management.
+    \item \textbf{HospitalSoft BD}: Local HMS solution used by some private clinics. Offers basic features (appointment, billing) but utilizes outdated technology with no AI integration.
+\end{itemize}
+
+\subsubsection*{Indirect Competitors}
+\begin{itemize}
+    \item \textbf{Traditional Paper-Based Systems}: Many small and medium hospitals in Bangladesh still rely on manual record-keeping. Low cost but highly inefficient and error-prone.
+    \item \textbf{WhatsApp/Phone-Based Booking}: Common practice where patients call or WhatsApp the hospital to book appointments. Unorganized with a high chance of double-booking.
+    \item \textbf{Excel-Based Management}: Some clinics use Excel spreadsheets for patient records. Minimal cost but lacks automation, security, and scalability.
+\end{itemize}
+
+\section{System overview}
+The \textbf{\titleP} is a comprehensive web application that manages five core functional areas:
+
+\subsection*{1. Patient Management Module}
+\begin{itemize}
+    \item Patient registration with complete demographic and medical information.
+    \item Digital medical record storage with history tracking.
+    \item Secure patient portal for accessing personal health information.
+    \item Appointment booking and rescheduling capabilities.
+\end{itemize}
+
+\subsection*{2. Doctor Management Module}
+\begin{itemize}
+    \item Doctor profile management with specialization and qualifications.
+    \item Daily appointment schedule and patient queue management.
+    \item AI-generated patient summaries for quick clinical review.
+    \item Digital prescription writing and medical note documentation.
+\end{itemize}
+
+\subsection*{3. Appointment Scheduling System}
+\begin{itemize}
+    \item Real-time availability checking for doctors.
+    \item Automated slot management with conflict prevention.
+    \item Appointment confirmation and reminder notifications.
+    \item Rescheduling and cancellation handling.
+\end{itemize}
+
+\subsection*{4. Billing and Invoice Management}
+\begin{itemize}
+    \item Automatic bill generation based on services rendered.
+    \item Itemized billing for consultations, tests, and medications.
+    \item Multiple payment method support (cash, card, online).
+    \item Digital invoice generation and email delivery.
+\end{itemize}
+
+\subsection*{5. AI-Powered Patient Record Summarizer $\star$}
+The system's flagship feature uses OpenAI's GPT technology to:
+\begin{itemize}
+    \item Analyze complete patient medical histories.
+    \item Extract key medical conditions, diagnoses, current medications, and treatments.
+    \item Summarize recent visits and test results while highlighting critical health alerts.
+    \item Present information in a concise, doctor-friendly format.
+\end{itemize}
+
+\section{Structure of the document}
+This document is organized into several comprehensive sections, each describing a specific aspect of the \titleP:
+
+\begin{itemize}
+    \item \textbf{Chapter 1: Introduction} - Defines goals, scope, and system overview.
+    \item \textbf{Chapter 2: Project Management Plan} - Describes team structure, process models, risk analysis, and timeline.
+    \item \textbf{Chapter 3: Requirement Specifications} - Details stakeholders, use cases, and formal requirements.
+    \item \textbf{Chapter 4: Architecture} - Outlines the MVC pattern and technology stack.
+    \item \textbf{Chapter 5: Design} - Covers component and GUI design.
+    \item \textbf{Chapter 6: Testing and Sustainability} - details test cases and long-term viability plans.
+\end{itemize}
+
+\section{Terms, Acronyms, and Abbreviations Used}
+This section defines the key terms, acronyms, and abbreviations used throughout this report to ensure clarity and consistency in interpretation.
+
+\begin{description}[style=multiline, leftmargin=3cm, font=\bfseries]
+    \item[AI] Artificial Intelligence: A branch of computer science concerned with developing systems capable of performing tasks that typically require human intelligence.
+    
+    \item[HMS] Hospital Management System: A comprehensive web-based platform designed to digitalize and streamline hospital operations.
+    
+    \item[NLP] Natural Language Processing: A field of AI focused on enabling computers to understand, interpret, and generate human language.
+    
+    \item[OpenAI API] An interface provided by OpenAI that enables integration of advanced AI language models (such as GPT-4).
+    
+    \item[GPT] Generative Pre-trained Transformer: A type of large language model developed by OpenAI, used to generate intelligent patient summaries.
+    
+    \item[CRUD] Create, Read, Update, and Delete: The four basic functions of persistent storage and database management.
+    
+    \item[API] Application Programming Interface: Protocols allowing different software applications to communicate with each other.
+    
+    \item[JWT] JSON Web Token: A secure method of transmitting information between parties as a JSON object, used for authentication.
+    
+    \item[HIPAA] Health Insurance Portability and Accountability Act: Standards for protecting sensitive patient health information.
+    
+    \item[PHI] Protected Health Information: Any information about health status or healthcare provision linked to a specific individual.
+    
+    \item[RBAC] Role-Based Access Control: A security mechanism that grants system permissions based on user roles.
+    
+    \item[ORM] Object-Relational Mapping: A technique converting data between incompatible type systems using OOP languages.
+    
+    \item[REST API] Representational State Transfer API: An architectural style for designing networked applications.
+    
+    \item[UI/UX] User Interface / User Experience: Visual elements and overall satisfaction when using the system.
+    
+    \item[PDF] Portable Document Format: A standard file format used for sharing medical reports and prescriptions.
+    
+    \item[SSL/TLS] Secure Sockets Layer / Transport Layer Security: Cryptographic protocols providing secure communication over a network.
+    
+    \item[Medical Record] A comprehensive document containing a patient's medical history, maintained digitally in the HMS.
+    
+    \item[AI Summary] A concise, clinically relevant overview of a patient's medical history automatically generated by AI.
+    
+    \item[Prompt Engineering] The practice of designing input prompts to AI language models to achieve desired outputs.
+    
+    \item[Stakeholder] Any individual or entity with an interest in the system, including patients, doctors, and administrators.
+    
+    \item[Cloud Hosting] Hosting applications and databases on remote servers accessed via the internet.
+\end{description}

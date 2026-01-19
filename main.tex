@@ -1,0 +1,141 @@
+\documentclass[12pt, a4paper]{report}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[dvipsnames]{xcolor} % Required for MidnightBlue, Goldenrod, ForestGreen
+\usepackage{graphicx}           % Required for images
+\usepackage{geometry}           % Page margins
+
+% --- FAST COMPILE TOGGLE ---
+\newif\ifdraftmode
+\draftmodefalse % Set to \draftmodetrue to see boxes instead of images
+\ifdraftmode
+  \PassOptionsToPackage{draft}{graphicx}
+\fi
+
+% --- MODULAR COMPILATION ---
+% Uncomment the line below and list the chapters you want to compile for speed.
+% \includeonly{chapters/design, chapters/introduction}
+
+\usepackage{array}              % Required for custom table columns
+\usepackage{booktabs}           % Better table lines
+\usepackage{multirow}           % REQUIRED: For merging rows in tables
+\usepackage{amssymb}            % REQUIRED: For the \checkmark symbol
+\usepackage{enumitem}           % REQUIRED: For better list spacing
+\usepackage{float}
+\usepackage{subcaption}
+
+% Set margins
+\geometry{left=1in, right=1in, top=1in, bottom=1in}
+
+% Define the custom 'C' column type used in your table
+\newcolumntype{C}[1]{>{\centering\arraybackslash}m{#1}}
+
+% -------------------------------------------------------------------
+% VARIABLES
+% -------------------------------------------------------------------
+\newcommand{\titleP}{MediHub-AI Powered Hospital Management System}
+\newcommand{\clientName}{National Hospital Chittagong}
+
+% Member 1
+\newcommand{\authorA}{Rotna Dipika Debnath}
+\newcommand{\IDA}{2104002}
+\newcommand{\phoneA}{01792129742}
+\newcommand{\passedCreditA}{101.75}
+\newcommand{\cgpaA}{3.51} 
+
+% Member 2
+\newcommand{\authorB}{Ayesha Labiba}
+\newcommand{\IDB}{2104008}
+\newcommand{\phoneB}{01996966634}
+\newcommand{\passedCreditB}{101.75}
+\newcommand{\cgpaB}{3.8}
+
+% Member 3
+\newcommand{\authorC}{Samonwita Sarker}
+\newcommand{\IDC}{2104038}
+\newcommand{\phoneC}{01602088135}
+\newcommand{\passedCreditC}{101.75}
+\newcommand{\cgpaC}{3.44}
+% -------------------------------------------------------------------
+
+\begin{document}
+
+% TITLE PAGE
+\begin{titlepage}
+    \begin{center}
+        \Large{\color{MidnightBlue} \textbf{Software Engineering (Sessional) Final Report} }\\
+        \vspace{0.5cm}
+        \large{\color{MidnightBlue} \textbf{Course: CSE-356} }
+        \vspace{1cm}
+        \begin{figure}[h!]
+            \centering
+            \includegraphics[width=0.35\textwidth]{logo.png} 
+            \label{fig:cuet_logo}
+        \end{figure}
+        \vspace{0.5cm}
+        \par\noindent{\color{Goldenrod}\rule{0.9\textwidth}{2pt}\\}
+        \vspace{0.3cm}
+        \Large{\color{MidnightBlue} \textbf{\titleP} }\\
+        \vspace{0.1cm}
+        \par\noindent{\color{Goldenrod}\rule{0.9\textwidth}{2pt}\\}
+        \vspace{0.3cm}
+        \large{\textbf{Stakeholder: \clientName}}
+        \vspace{1 cm}
+        \Large{\color{ForestGreen}{\textbf{Team Members}}\\}
+        {\par\noindent\color{ForestGreen}\rule{0.4\textwidth}{0.9pt}}\\
+        \vspace{0.5cm}
+        \large \textbf{\authorA} \\ \large ID: \IDA\\
+        \vspace{0.4cm}
+        \large \textbf{\authorB} \\ \large ID: \IDB\\
+        \vspace{0.4cm}
+        \large \textbf{\authorC} \\ \large ID: \IDC\\
+        \vfill
+        \par\noindent\color{Goldenrod}\rule{\textwidth}{2pt}
+        \vspace{0.2cm}
+        \large{\textcolor{NavyBlue}{Department of Computer Science and Engineering (CSE)}}\\
+        \large{\textbf{\textcolor{NavyBlue}{Chittagong University of Engineering \& Technology (CUET)}}}\\
+        \textcolor{black}{Chattogram- 4349, Bangladesh}\\
+    \end{center}
+    \clearpage
+    \begin{center}
+        \Large{\color{MidnightBlue} \textbf{Team Members} }
+        \vspace{1cm}
+    \end{center}
+    \begin{table}[ht]
+        \centering
+        \setlength{\tabcolsep}{3pt}
+        \renewcommand{\arraystretch}{1.5}
+        \begin{tabular}{|C{2.5cm}|C{2.5cm}|C{1.8cm}|C{3cm}|C{2.5cm}|C{2cm}|C{1.5cm}|}
+            \hline
+            \textbf{Photo} & \textbf{Name} & \textbf{ID} & \textbf{Email} & \textbf{Contact NO.} & \textbf{Total Credit Passed} & \textbf{CGPA acquired} \\ 
+            \hline
+            \includegraphics[width=2cm]{member1 (1).png} & \authorA & \IDA & u\IDA@ student.cuet.ac.bd & \phoneA & \passedCreditA & \cgpaA \\ \hline
+            \includegraphics[width=2cm]{IMG_1831 (1).jpeg} & \authorB & \IDB & u\IDB@ student.cuet.ac.bd & \phoneB & \passedCreditB & \cgpaB \\ \hline
+            \includegraphics[width=2cm]{member3 (1).png} & \authorC & \IDC & u\IDC@ student.cuet.ac.bd & \phoneC & \passedCreditC & \cgpaC \\ \hline
+        \end{tabular}
+    \end{table}
+\end{titlepage}
+
+\newpage
+\include{chapters/executive_summary}
+
+\newpage
+\tableofcontents
+\newpage
+\listoffigures
+\addcontentsline{toc}{chapter}{List of Figures}
+\listoftables
+\addcontentsline{toc}{chapter}{List of Tables}
+
+\newpage
+\include{chapters/introduction}
+\include{chapters/project_management}
+\include{chapters/requirement_specifications}
+\include{chapters/architecture}
+\include{chapters/design}
+\include{chapters/testing}
+
+\include{chapters/acknowledgement}
+\include{chapters/references}
+
+\end{document}

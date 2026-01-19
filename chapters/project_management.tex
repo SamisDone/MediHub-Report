@@ -1,0 +1,132 @@
+\chapter{Project Management Plan}
+
+\section{Project Organization}
+Effective project management requires organizing the ``People'' resource—one of Pressman's \textbf{4 P's} (People, Product, Process, Project). The team structure is organized to ensure clear responsibilities and efficient collaboration.
+
+\subsection{Individual Contribution to the project}
+The individual contributions are detailed in Table \ref{tab:contribution}. This distribution ensures that both the frontend (View) and backend/logic (Controller/Model) components are developed in parallel.
+
+\begin{table}[h!]
+    \centering
+    \caption{Individual Contribution to the project}
+    \label{tab:contribution}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{|>{\centering\arraybackslash}m{3.5cm}|c|c|c|c|c|c|c|}
+        \hline
+        \textbf{Member Name} & \textbf{Req. Spec} & \textbf{Planning} & \textbf{Designing} & \textbf{Model Building} & \textbf{User Interface} & \textbf{Testing} & \textbf{Deployment} \\
+        \hline
+        \textbf{\authorA} & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\ \hline
+        \textbf{\authorB} & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\ \hline
+        \textbf{\authorC} & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\ \hline
+    \end{tabular}%
+    }
+\end{table}
+
+\section{Process Model Used}
+The development of the \textbf{\titleP} follows the \textbf{Agile Process Model}, specifically utilizing the \textbf{Scrum Framework}. According to Pressman, Agile is the most suitable approach when requirements are subject to change and rapid delivery of working software is prioritized.
+
+\subsection{Rationale for choosing lifecycle model}
+Based on the characteristics of modern web development and Pressman’s selection criteria, the Agile model was chosen for the following reasons:
+
+\begin{itemize}
+    \item \textbf{Handling Uncertainty:} As healthcare requirements (like specific doctor workflows) may evolve during development, Agile allows for adaptive planning.
+    \item \textbf{Incremental Delivery:} The model supports the delivery of software in increments (e.g., first the Patient Portal, then the AI integration), allowing for early testing and feedback.
+    \item \textbf{Customer Collaboration:} Regular iterations ensure that the stakeholders (\clientName) can validate the UI/UX design before the final deployment.
+\end{itemize}
+
+\section{Risk Analysis}
+Following the \textbf{RMMM (Risk Mitigation, Monitoring, and Management)} plan strategy outlined in Pressman, the following risks have been identified and analyzed.
+
+\begin{description}
+    \item[Technical Risks:] Potential failure of the AI API to process complex medical terms accurately.
+    \begin{itemize}
+        \item \textit{Mitigation:} Implementation of a robust fallback mechanism and extensive training of the prompt engineering model.
+    \end{itemize}
+    
+    \item[Project Risks:] Potential schedule slippage due to academic conflicts (exams).
+    \begin{itemize}
+        \item \textit{Mitigation:} Adoption of a microscopic schedule with weekly buffers to accommodate unforeseen delays.
+    \end{itemize}
+    
+    \item[Security Risks:] Unauthorized access to Protected Health Information (PHI).
+    \begin{itemize}
+        \item \textit{Mitigation:} Enforcing strict Role-Based Access Control (RBAC) and encrypting all database entries.
+    \end{itemize}
+\end{description}
+
+\section{Constraints to project implementation}
+Every project is bound by specific limitations. For \titleP, the following constraints apply:
+\begin{itemize}
+    \item \textbf{Schedule Constraint:} The final deliverable must be deployed within the fixed 14-week academic semester.
+    \item \textbf{Budget Constraint:} The project must operate with zero capital expenditure, utilizing free-tier cloud services (Firebase/Vercel).
+    \item \textbf{Technical Constraint:} The system must remain compatible with legacy hospital hardware (low-end desktops).
+\end{itemize}
+
+\section{Hardware and Software Resource Requirements}
+To support the development process, the following tools and technologies are required:
+
+\subsection*{Software Resources}
+\begin{itemize}
+    \item \textbf{Development Environment:} Visual Studio Code, Git/GitHub.
+    \item \textbf{Frontend Stack:} React.js, Tailwind CSS (for responsive UI).
+    \item \textbf{Backend/Database:} Node.js, Google Firebase (Firestore).
+    \item \textbf{AI/ML Services:} Google Gemini API (for summarization logic).
+\end{itemize}
+
+\subsection*{Hardware Resources}
+\begin{itemize}
+    \item \textbf{Development Machines:} Intel Core i5/Ryzen 5, 8GB RAM minimum.
+    \item \textbf{Deployment Target:} Cloud-hosted serverless environment.
+\end{itemize}
+
+\section{Project Timeline and Schedule}
+The project follows a defined timeline separated into distinct phases, ensuring tracking and control:
+\begin{enumerate}
+    \item \textbf{Phase 1 (Inception \& Planning):} Requirement elicitation and feasibility study (Weeks 1-2).
+    \item \textbf{Phase 2 (Design \& Modeling):} MVC Architecture design and database schema definition (Weeks 3-4).
+    \item \textbf{Phase 3 (Construction - Sprint 1):} Development of Authentication and Patient Modules (Weeks 5-8).
+    \item \textbf{Phase 4 (Construction - Sprint 2):} AI Integration and Doctor Dashboard (Weeks 9-11).
+    \item \textbf{Phase 5 (Deployment \& Testing):} System integration testing and final presentation (Weeks 12-14).
+\end{enumerate}
+
+\section{Estimated Budget}
+\begin{table}[h!]
+    \centering
+    \caption{Estimated Budget Breakdown}
+    \begin{tabular}{|l|c|}
+        \hline
+        \textbf{Component} & \textbf{Cost (BDT)} \\
+        \hline
+        Domain Name Registration & 1,000 \\
+        Cloud Hosting (Developer Tier) & 0 \\
+        Database Instance (Free Tier) & 0 \\
+        Documentation & 500 \\
+        \hline
+        \textbf{Total Estimated Cost} & \textbf{1,500} \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{Social/Cultural/Environmental impact of the project}
+The implementation of the \textbf{\titleP} is designed to create a transformative effect on the healthcare ecosystem.
+
+\subsection{Social Impact}
+The system democratizes access to healthcare data:
+\begin{itemize}
+    \item \textbf{Accessibility:} Patients gain direct access to their medical history, fostering transparency and trust.
+    \item \textbf{Efficiency:} Automation reduces the cognitive load on medical staff, decreasing burnout rates.
+\end{itemize}
+
+\subsection{Cultural Impact}
+The system supports a shift towards digital literacy in healthcare:
+\begin{itemize}
+    \item \textbf{Modernization:} It encourages the transition from traditional, manual record-keeping to data-driven decision-making.
+    \item \textbf{Standardization:} Ensures consistent quality of care documentation across different doctors and shifts.
+\end{itemize}
+
+\subsection{Environmental Impact}
+The project promotes sustainability:
+\begin{itemize}
+    \item \textbf{Paperless Operations:} Drastically reduces the consumption of paper for prescriptions and records.
+    \item \textbf{Resource Optimization:} Cloud storage minimizes the need for physical climate-controlled archives, reducing energy consumption.
+\end{itemize}

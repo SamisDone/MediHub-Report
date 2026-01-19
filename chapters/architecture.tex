@@ -1,0 +1,74 @@
+\chapter{Architecture}
+
+\section{Architectural model/style used}
+The architectural design of \textbf{\titleP} adheres to the \textbf{Model-View-Controller (MVC)} pattern. As defined by software engineering principles (e.g., Pressman \& Maxim), this architecture enforces a strict \textbf{separation of concerns}, isolating the ``Information Content'' (Data) from the ``Information Rendering'' (Presentation).
+
+The system is partitioned into three distinct vertical sections—View, Controller, and Model—as illustrated in Figure \ref{fig:mvc_architecture}. This structure ensures that modifications to the user interface do not necessitate changes to the underlying data structures, and vice versa.
+
+\begin{figure}[h!]
+    \centering
+    % Ensure your image file is named 'mvc.png' and is in the same folder
+    \includegraphics[width=0.8\textwidth]{Mermaid Chart - Create complex, visual diagrams with text.-2026-01-19-023522.png}
+    \caption{MediHub MVC Architectural Pattern}
+    \label{fig:mvc_architecture}
+\end{figure}
+
+\subsection{Component Breakdown}
+
+\subsubsection{I. View (Presentation)}
+The View is responsible solely for the user interface (UI) and user experience (UX). It acts as a passive consumer of state, rendering data provided by the Controller.
+\begin{itemize}
+    \item \textbf{View Archetypes:} These represent high-level pages tailored to specific user roles (e.g., Patient Portal, Doctor Dashboard, Admin Panel).
+    \item \textbf{UI Templates:} Reusable layout structures, such as \texttt{DashboardLayout}, ensure visual consistency across the application.
+    \item \textbf{Atom Components:} Small, indivisible UI elements (e.g., \texttt{GlassCard}, Buttons) are composed to build larger interfaces, utilizing the Tailwind CSS framework.
+\end{itemize}
+
+\subsubsection{II. Controller (Logic)}
+The Controller acts as the mediator between the user and the backend, handling business logic, security, and orchestration.
+\begin{itemize}
+    \item \textbf{Access Controller (Router):} Implemented via TanStack Router, this component maps URLs to views and performs ``Route Guarding'' to ensure only authenticated users can access protected pages.
+    \item \textbf{State Orchestrator:} The core logic engine (e.g., \texttt{AuthContext}) that manages the application state. It processes UI events and determines whether to trigger an AI request or a database operation.
+    \item \textbf{AI Service Gateway:} Included within the proxy logic, this component encapsulates the communication with external AI services (Google Gemini), decoupling sensitive API handling from the client-side view.
+\end{itemize}
+
+\subsubsection{III. Model (Data)}
+The Model manages the ``Information Content,'' persistence mechanisms, and data validation.
+\begin{itemize}
+    \item \textbf{Data Access Object (DAO):} The \texttt{firebase-utils.ts} module serves as an abstraction mechanism. It handles low-level read/write operations, ensuring the Controller does not need to know the specific implementation details of the database.
+    \item \textbf{Persistence Model:} The Cloud Firestore database stores schema-less data for \textit{User Profiles}, \textit{Appointments}, and \textit{Medical Records}, providing real-time synchronization capabilities.
+\end{itemize}
+
+\section{Rationale for choosing architectural model/style}
+The selection of this strictly decoupled MVC pattern is justified by the following engineering principles:
+
+\begin{itemize}
+    \item \textbf{Separation of Concerns:} By decoupling the View from the Model, the team can modify the user interface (e.g., updating aesthetic themes) without risking data integrity in the backend.
+    \item \textbf{Scalability of AI Services:} The use of a specialized Controller (AI Gateway) allows the system to switch or upgrade AI models (e.g., from Gemini 1.5 to a future version) without requiring refactoring of the frontend code.
+    \item \textbf{Real-Time Responsiveness:} The architecture leverages the ``Observer Pattern'' (indicated by the dashed feedback lines in Figure \ref{fig:mvc_architecture}). Changes in the Model are automatically pushed to the View via the Controller, ensuring patients and doctors see live updates without manual refreshing.
+\end{itemize}
+
+\section{Technology, software, and hardware used}
+The implementation of \textbf{\titleP} utilizes a modern technology stack selected to support the architectural divisions defined above.
+
+\subsection{Software Requirements}
+\begin{itemize}
+    \item \textbf{Front-end (View):} React.js (TypeScript) for component-based UI; Tailwind CSS v4 for styling.
+    \item \textbf{Logic (Controller):} Node.js runtime; Express.js for the AI proxy; TanStack Router for navigation logic.
+    \item \textbf{Database (Model):} Google Cloud Firestore (NoSQL) for flexible, real-time data storage.
+    \item \textbf{AI Integration:} Google Gemini API for intelligent health assistance.
+    \item \textbf{Version Control:} Git \& GitHub for source code management.
+\end{itemize}
+
+\subsection{Hardware Requirements}
+To ensure the system is accessible in resource-constrained environments, the hardware requirements are minimized:
+
+\begin{itemize}
+    \item \textbf{Server Side:} Serverless Cloud Environment (Google Cloud Platform/Firebase) eliminates the need for physical server maintenance.
+    \item \textbf{Client Side:}
+    \begin{itemize}
+        \item \textbf{Device:} Any internet-enabled computer, tablet, or smartphone.
+        \item \textbf{Processor:} Intel Core i3 / AMD Ryzen 3 or equivalent mobile processor.
+        \item \textbf{RAM:} 4 GB minimum (8 GB recommended for optimal performance).
+        \item \textbf{Network:} Stable internet connection (minimum 5 Mbps).
+    \end{itemize}
+\end{itemize}
