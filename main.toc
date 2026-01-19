@@ -1,0 +1,86 @@
+\contentsline {chapter}{Executive Summary}{1}{chapter*.3}%
+\contentsline {chapter}{List of Figures}{6}{chapter*.8}%
+\contentsline {chapter}{List of Tables}{7}{chapter*.9}%
+\contentsline {chapter}{\numberline {1}Introduction}{8}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Goals and Objectives of the Project}{8}{section.1.1}%
+\contentsline {paragraph}{Objectives}{8}{section*.10}%
+\contentsline {section}{\numberline {1.2}Scope of the Work}{9}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Current Situation and Context}{9}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Competing Products (Available in Market)}{9}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}System Overview}{10}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Structure of the Document}{12}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Terms, Acronyms, and Abbreviations Used}{12}{section.1.5}%
+\contentsline {chapter}{\numberline {2}Project Management Plan}{14}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Project Organization}{14}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Individual Contribution to the Project}{14}{subsection.2.1.1}%
+\contentsline {section}{\numberline {2.2}Process Model Used}{14}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Rationale for Choosing Lifecycle Model}{14}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Risk Analysis}{15}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3}Constraints to Project Implementation}{15}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Hardware and Software Resource (Tools/Language) Requirements}{15}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Project Timeline and Schedule}{16}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Estimated Budget}{16}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Social/Cultural/Environmental Impact of the Project}{17}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1}Social Impact}{17}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2}Cultural Impact}{17}{subsection.2.7.2}%
+\contentsline {subsection}{\numberline {2.7.3}Environmental Impact}{17}{subsection.2.7.3}%
+\contentsline {chapter}{\numberline {3}Requirement Specifications}{18}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Stakeholders for the System}{18}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Use case diagram with Graphical and Textual Description}{19}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Development of Software Requirements Specification (SRS)}{23}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Development of use case template}{24}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Activity Diagram}{27}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Static Model – Class Diagram}{29}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Dynamic Model – Sequence Diagram}{31}{subsection.3.6.1}%
+\contentsline {section}{\numberline {3.7}Safety and Security requirements}{36}{section.3.7}%
+\contentsline {subsection}{\numberline {3.7.1}Access Requirements}{36}{subsection.3.7.1}%
+\contentsline {subsection}{\numberline {3.7.2}Integrity Requirements}{36}{subsection.3.7.2}%
+\contentsline {subsection}{\numberline {3.7.3}Privacy Requirements}{36}{subsection.3.7.3}%
+\contentsline {chapter}{\numberline {4}Architecture}{37}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Architectural Model/Style Used}{37}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Component Breakdown}{37}{subsection.4.1.1}%
+\contentsline {subsubsection}{I. View (Presentation)}{37}{section*.36}%
+\contentsline {subsubsection}{II. Controller (Logic)}{37}{section*.37}%
+\contentsline {subsubsection}{III. Model (Data)}{39}{section*.38}%
+\contentsline {section}{\numberline {4.2}Rationale for Choosing MVC Architecture}{39}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Technology, Software and Hardware Used}{39}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Software Requirements}{40}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Hardware Requirements}{40}{subsection.4.3.2}%
+\contentsline {chapter}{\numberline {5}Design}{41}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Component level design following pattern}{41}{section.5.1}%
+\contentsline {section}{\numberline {5.2}DFD Diagram}{42}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Component Diagrams}{43}{subsection.5.2.1}%
+\contentsline {section}{\numberline {5.3}ER Diagram}{46}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Structure Diagram}{46}{subsection.5.3.1}%
+\contentsline {section}{\numberline {5.4}UX design}{48}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Public Landing Interface}{48}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Admin Interface}{49}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Patient Interface}{50}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}Doctor Interface}{52}{subsection.5.4.4}%
+\contentsline {chapter}{\numberline {6}Testing and sustainability plan}{54}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Requirements/Specifications-Based System-Level Test Cases}{55}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Traceability of Test Cases to Use Cases}{59}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Techniques Used for Test Generation}{60}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Requirements-Based Testing}{60}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Boundary Value Analysis}{60}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}State Transition Testing}{61}{subsection.6.2.4}%
+\contentsline {subsection}{\numberline {6.2.5}Unit Testing}{61}{subsection.6.2.5}%
+\contentsline {subsection}{\numberline {6.2.6}Manual Testing}{61}{subsection.6.2.6}%
+\contentsline {subsubsection}{Manual Test 1: User Registration and Authentication Flow}{61}{section*.64}%
+\contentsline {subsubsection}{Manual Test 2: End-to-End Appointment Booking}{62}{section*.65}%
+\contentsline {subsection}{\numberline {6.2.7}Automated Testing}{62}{subsection.6.2.7}%
+\contentsline {subsubsection}{Automated Test Suite 1: Authentication Integration Tests}{63}{section*.66}%
+\contentsline {subsubsection}{Automated Test Suite 2: Appointment and Record Management}{63}{section*.67}%
+\contentsline {subsection}{\numberline {6.2.8}Load Testing Process}{63}{subsection.6.2.8}%
+\contentsline {subsection}{\numberline {6.2.9}Testing with Jenkins}{63}{subsection.6.2.9}%
+\contentsline {section}{\numberline {6.3}Assessment of the Goodness of the Test Suite}{64}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Application Program Interface (API)}{64}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Authentication \& Security}{64}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Appointments \& Availability}{66}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Medical Records \& AI Summarization}{67}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Billing \& Notifications}{68}{subsection.6.4.4}%
+\contentsline {section}{\numberline {6.5}Sustainability Plan}{68}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}Scalability}{68}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}Flexibility / Customization}{68}{subsection.6.5.2}%
+\contentsline {subsection}{\numberline {6.5.3}Maintenance and Security}{69}{subsection.6.5.3}%
+\contentsline {chapter}{Acknowledgement}{70}{chapter*.77}%

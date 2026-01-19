@@ -1,11 +1,11 @@
 \chapter{Architecture}
 
-\section{Architectural model/style used}
+\section{Architectural Model/Style Used}
 The architectural design of \textbf{\titleP} adheres to the \textbf{Model-View-Controller (MVC)} pattern. As defined by software engineering principles (e.g., Pressman \& Maxim), this architecture enforces a strict \textbf{separation of concerns}, isolating the ``Information Content'' (Data) from the ``Information Rendering'' (Presentation).
 
 The system is partitioned into three distinct vertical sections—View, Controller, and Model—as illustrated in Figure \ref{fig:mvc_architecture}. This structure ensures that modifications to the user interface do not necessitate changes to the underlying data structures, and vice versa.
 
-\begin{figure}[h!]
+\begin{figure}[htbp]
     \centering
     % Ensure your image file is named 'mvc.png' and is in the same folder
     \includegraphics[width=0.8\textwidth]{images/mvc_architecture.png}
@@ -38,7 +38,7 @@ The Model manages the ``Information Content,'' persistence mechanisms, and data 
     \item \textbf{Persistence Model:} The Cloud Firestore database stores schema-less data for \textit{User Profiles}, \textit{Appointments}, and \textit{Medical Records}, providing real-time synchronization capabilities.
 \end{itemize}
 
-\section{Rationale for choosing architectural model/style}
+\section{Rationale for Choosing MVC Architecture}
 The selection of this strictly decoupled MVC pattern is justified by the following engineering principles:
 
 \begin{itemize}
@@ -47,7 +47,7 @@ The selection of this strictly decoupled MVC pattern is justified by the followi
     \item \textbf{Real-Time Responsiveness:} The architecture leverages the ``Observer Pattern'' (indicated by the dashed feedback lines in Figure \ref{fig:mvc_architecture}). Changes in the Model are automatically pushed to the View via the Controller, ensuring patients and doctors see live updates without manual refreshing.
 \end{itemize}
 
-\section{Technology, software, and hardware used}
+\section{Technology, Software and Hardware Used}
 The implementation of \textbf{\titleP} utilizes a modern technology stack selected to support the architectural divisions defined above.
 
 \subsection{Software Requirements}

@@ -1,6 +1,6 @@
 \chapter{Requirement Specifications}
 
-\section{Stakeholders for the system}
+\section{Stakeholders for the System}
 
 \textbf{1. Patients}
 \begin{itemize}
@@ -26,6 +26,7 @@
     \item \textbf{Benefits}: Centralized control, operational insights, improved efficiency, data-driven decision making.
 \end{itemize}
 
+\clearpage
 \section{Use case diagram with Graphical and Textual Description}
 The use case diagram illustrates the functional requirements and interactions within the AI-Powered Hospital Management System. It employs actors and use cases to model the system’s behavior, where actors represent the users (Patient and Doctor) and use cases represent the functionalities they can perform. The relationships between use cases are depicted using \guillemotleft include\guillemotright{} and \guillemotleft extend\guillemotright{} notations. The \guillemotleft include\guillemotright{} relationship indicates mandatory steps required to complete a use case, while \guillemotleft extend\guillemotright{} represents optional functionalities that may enhance the base use case under certain conditions.
 
@@ -33,18 +34,26 @@ The system’s use cases include: Register, Login, Check Doctor Availability, Bo
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/IMG_6907.jpg}
-    \caption{Patient Use Case Diagram}
-    \label{fig:patient_usecase}
+    \includegraphics[width=0.85\textwidth]{images/usecase_entire_system.jpg}
+    \caption{Complete System Use Case Diagram}
+    \label{fig:usecase_entire_system}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/IMG_6908.jpg}
-    \caption{Doctor Use Case Diagram}
+    \includegraphics[width=0.85\textwidth]{images/usecase_appointment.jpeg}
+    \caption{Appointment Management Use Case Diagram}
+    \label{fig:usecase_appointment}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/usecase_consultation.jpeg}
+    \caption{Consultation Use Case Diagram}
     \label{fig:doctor_usecase}
 \end{figure}
 
+\clearpage
 \section{Development of Software Requirements Specification (SRS)}
 The development of the Software Requirements Specification (SRS) for the AI-Powered Hospital Management System (HMS) was carried out through a systematic process aimed at clearly defining all functional and non-functional requirements of the project. The SRS serves as a formal document that bridges the gap between the users’ needs and the technical implementation by providing a detailed description of what the system is expected to do.
 
@@ -67,415 +76,170 @@ The following steps were followed in the development of the SRS:
     Based on these behavioral models, a class diagram was designed to represent the system’s static structure, including key entities such as Patient, Doctor, Appointment, MedicalRecord, and Billing. The class diagram defines relationships among these components and serves as a blueprint for database design and system implementation.
 \end{itemize}
 
-\section{Development of Use Case Template}
+\clearpage
+\section{Development of use case template}
 A use case template provides a structured and detailed textual description of each use case identified in the use case diagram. It documents the step-by-step interactions between actors and the system, including normal flows, alternative flows, and exception scenarios. The template ensures consistency in documenting functional requirements and serves as a reference for system design and testing phases.
 
-% --- TABLE: Patient Registration ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Patient Registration \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Patient \\ \hline
-        \textbf{Goal in Context} & To allow new patients to create an account and store their personal, medical, and contact details in the hospital management system for future access to appointments, reports, and billing. \\ \hline
-        \textbf{Preconditions} & Patient must not have an existing account in the system. Internet connection and access to the registration page are required. \\ \hline
-        \textbf{Trigger} & Patient selects the “Register” option on the login page or homepage. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Patient navigates to the registration form.
-            \item Patient enters required details (name, email/phone, date of birth, gender, address, password, etc.).
-            \item System validates all fields and checks for existing accounts.
-            \item System encrypts password and stores patient data securely.
-            \item System confirms successful registration and prompts for login.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Missing or invalid input — system highlights errors and requests correction.
-            \item Email/phone already registered — system displays duplication warning and suggests login.
-            \item Weak password — system prompts user to create a stronger password.
-            \item Network/server error — system displays error message and halts registration.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High priority, required for enabling new patients to access hospital services. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & Occasional — used once per new patient. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Patient Registration}
+% --- TABLE: Schedule Appointment ---
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{|p{4cm}|p{10cm}|}
+\hline
+
+\textbf{Use Case} & Schedule  Appointment \\ \hline
+
+\textbf{Iteration} & 1, last modification: November 2025 \\ \hline
+
+\textbf{Primary Actors} & Patient, Doctor \\ \hline
+
+\textbf{Goal in Context} &
+Allow a patient to schedule a medical appointment with a doctor and receiving confirmation and invoice
+Enable the doctor to maintain an personal schedule . \\ \hline
+
+\textbf{Preconditions} &
+\begin{minipage}[t]{10cm}
+\begin{itemize}
+    \item Patient is registered and logged in.
+    \item Doctor profile and schedule exist in the system.
+\end{itemize}
+\end{minipage} \\ \hline
+
+\textbf{Trigger} &
+\begin{minipage}[t]{10cm}
+\begin{itemize}
+    \item Patient selects to book an appointment.
+    \item Doctor updates personal schedule.
+\end{itemize}
+\end{minipage} \\ \hline
+
+\textbf{Scenario} &
+\begin{minipage}[t]{10cm}
+\begin{enumerate}
+    \item Patient logs into the system and searches for doctor
+    \item System displays doctor list and \textit{includes} "View Doctor's Profile and Schedule".
+    \item Patient selects a time slot from available slots and confirms.
+    \item System generates invoice and sends it to the patient.
+    \item System sends confirmation notifications to patient and doctor.
+    \item If doctor updates personal availability,system recalculates  time slots.
+    \item System notifies affected patients if any appointment is impacted.
+\end{enumerate}
+\end{minipage} \\ \hline
+
+\textbf{Exceptions} &
+\begin{minipage}[t]{10cm}
+\begin{enumerate}
+    \item Appointment confirmation fails due to system error.
+    \item Cancellation attempted within  5 hours of appointment — system blocks the action
+   
+\end{enumerate}
+\end{minipage} \\ \hline
+
+\textbf{Priority} & High priority, essential for appointment management. \\ \hline
+
+\textbf{When Available} & Release 1.0. \\ \hline
+
+\textbf{Frequency of Use} & Moderate, based on patient demand. \\ \hline
+
+\textbf{Channels to Actor} &
+Web application, mobile app, email/SMS notifications. \\ \hline
+
+
+\textbf{Open Issues} &
+\begin{minipage}[t]{10cm}
+\begin{enumerate}
+    \item Should rescheduling introduced separately?
+    \item Should doctors be allowed to override the 5 hour cancellation limit?
+\end{enumerate}
+\end{minipage} \\ \hline
+
+\end{tabular}
+\caption{Use Case Template: Schedule Appointment}
 \end{table}
 
-\newpage
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{|p{4cm}|p{10cm}|}
+\hline
 
-% --- TABLE: Patient Login ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Patient Login \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Patient \\ \hline
-        \textbf{Goal in Context} & To authenticate patients and allow them to securely access personalized features such as appointment scheduling, medical history, and billing information within the AI-powered hospital management system. \\ \hline
-        \textbf{Preconditions} & Patient must have a registered account with valid login credentials. \\ \hline
-        \textbf{Trigger} & Patient navigates to the hospital portal and clicks the “Login” button. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Patient enters registered email/phone number and password.
-            \item System validates credentials through the authentication module.
-            \item AI assistant checks for anomalies or multiple failed login attempts.
-            \item System creates a secure session for the patient.
-            \item System redirects the patient to their personalized dashboard showing appointments, prescriptions, and billing summary.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Invalid credentials — system displays error message and requests re-entry.
-            \item Account not found — system suggests patient registration.
-            \item Account locked — system displays lock notification and provides password recovery options.
-            \item Network/server error — system displays connection issue message.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High priority, essential for accessing all personalized patient features. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & Multiple times per patient session. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Patient Login}
+\textbf{Use Case} & Manage  Consultation \\ \hline
+
+\textbf{Iteration} & 1, last modification: November 2025 \\ \hline
+
+\textbf{Primary Actors} & Patient, Doctor \\ \hline
+
+\textbf{Goal in Context} &
+Enable patients to upload medical documents and allow doctors to access patient records, view AI-generated summaries, prescribe medications/tests, and update consultation status. \\ \hline
+
+\textbf{Preconditions} &
+\begin{minipage}[t]{10cm}
+\begin{itemize}
+    \item Patient is logged in to upload documents.
+    \item Doctor is logged in to access patient records.  
+\end{itemize}
+\end{minipage} \\ \hline
+
+\textbf{Trigger} &
+\begin{minipage}[t]{10cm}
+\begin{itemize}
+    \item Patient chooses to upload medical documents.
+    \item Doctor selects a patient profile to begin consultation.
+\end{itemize}
+\end{minipage} \\ \hline
+
+\textbf{Scenario} &
+\begin{minipage}[t]{10cm}
+\begin{enumerate}
+    \item Patient logs into the system.
+    \item Patient uploads medical documents.
+    \item Doctor selects a particular patient's profile after logging in.
+    \item Doctor accesses the patient's medical files.
+    \item System generates and displays an AI-generated patient summary.
+    \item Doctor prescribes medication and diagnostic tests.
+    \item Doctor updates the consultation status (e.g., In Progress, Completed).
+    \item System records all updates and stores them in the patient's record.
+\end{enumerate}
+\end{minipage} \\ \hline
+
+\textbf{Exceptions} &
+\begin{minipage}[t]{10cm}
+\begin{enumerate}
+    \item File upload failure due to unsupported format or system error.
+    \item Prescription update error due to connection or server issue.
+\end{enumerate}
+\end{minipage} \\ \hline
+
+\textbf{Priority} & High priority, core to medical consultation workflow. \\ \hline
+
+\textbf{When Available} & Release 1.0 \\ \hline
+
+\textbf{Frequency of Use} & High — used for every doctor-patient consultation. \\ \hline
+
+\textbf{Channels to Actor} &
+Web application, mobile app. \\ \hline
+
+\textbf{Open Issues} &
+\begin{minipage}[t]{10cm}
+\begin{enumerate}
+    \item Should patients be allowed to delete medical documents?
+    \item Should AI-summary generation be optional or mandatory?
+
+\end{enumerate}
+\end{minipage} \\ \hline
+
+\end{tabular}
+\caption{Use Case Template: Manage Consultation}
 \end{table}
 
-\newpage
 
-% --- TABLE: Book Appointment ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Book Appointment \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Patient \\ \hline
-        \textbf{Goal in Context} & To allow patients to schedule an appointment with an available doctor based on specialty, date, and time preferences. \\ \hline
-        \textbf{Preconditions} & Patient must be logged in and registered in the hospital system. Doctor schedule data must be available. \\ \hline
-        \textbf{Trigger} & Patient selects “Book Appointment” from the dashboard. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Patient selects medical department or doctor specialization.
-            \item System \textit{includes} “Check Doctor Availability” to display free slots.
-            \item Patient selects suitable time and confirms appointment.
-            \item System records booking and sends confirmation with appointment details.
-            \item System \textit{extends} “Cancel Appointment” if the user later cancels.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Network/server error — booking fails with retry option.
-            \item Invalid patient ID or expired session — system prompts re-login.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High priority, core functionality for patient services. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & Occasional — depends on patient visits. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Book Appointment}
-\end{table}
-
-\newpage
-
-% --- TABLE: Payment ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Payment \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Patient \\ \hline
-        \textbf{Goal in Context} & To allow patients to view billing information after consultation, treatment, or lab tests, and to proceed with secure online payment. \\ \hline
-        \textbf{Preconditions} & Patient must have a completed service or appointment that generates a bill. \\ \hline
-        \textbf{Trigger} & System generates an invoice after service completion or discharge. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item System prepares invoice based on consultation, tests, and medications.
-            \item System notifies patient about the new invoice.
-            \item Patient views detailed bill.
-            \item System \textit{includes} “Make Payment” so patient can pay online.
-            \item Payment confirmation updates the billing status.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Payment failure — system allows retry or alternative method.
-            \item Network/server issue — system queues invoice for later delivery.
-            \item Incorrect billing — system allows support request.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High priority, essential for billing and financial operations. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & After every billable service or visit. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Payment}
-\end{table}
-
-\newpage
-
-% --- TABLE: View Medical Records ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & View Medical Records \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Patient \\ \hline
-        \textbf{Goal in Context} & To allow patients to access their complete medical records securely online, with separate options for prescriptions, lab reports, imaging, and other health documents. \\ \hline
-        \textbf{Preconditions} & Patient must be registered and logged into the system; medical records must be available. \\ \hline
-        \textbf{Trigger} & Patient navigates to the “Medical Records” section from the dashboard. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item System displays the "Medical Records" menu with separate options:
-            \begin{itemize}[noitemsep,topsep=0pt]
-                \item Prescriptions
-                \item Lab Reports
-                \item Imaging / Radiology
-                \item Other Health Documents
-            \end{itemize}
-            \item Patient selects a category to view records.
-            \item System retrieves and displays records for the selected category.
-            \item Patient can download or print any document for reference.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item No records available — system shows “No records found.”
-            \item Record not yet uploaded — system displays “Pending” status.
-            \item Network/server error — system prompts retry.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High priority, ensures patient access to all personal health information. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & Frequent — patients access before consultations, for prescriptions, or test review. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: View Medical Records}
-\end{table}
-
-% --- TABLE: Receive Notifications ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Receive Notifications \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Patient \\ \hline
-        \textbf{Goal in Context} & To keep patients informed about appointment confirmations, cancellations, test results, invoices, and hospital announcements. \\ \hline
-        \textbf{Preconditions} & Patient must have an active account and valid contact preferences (email or app). \\ \hline
-        \textbf{Trigger} & Automatically triggered by system events such as appointment booking, payment, or report upload. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item System detects a relevant event (e.g., appointment confirmation).
-            \item Notification module formats and sends a personalized message.
-            \item Patient receives the notification via dashboard or SMS/email.
-            \item Patient can view or dismiss the message.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Notification delivery failure — system retries automatically.
-            \item Outdated contact information — system requests update.
-            \item Server queue delay — notification delivered later.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & Medium priority, improves user awareness and engagement. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & Frequent — after every key transaction or update. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Receive Notifications}
-\end{table}
-
-\newpage
-
-% --- TABLE: Doctor Login ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Doctor Login \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Doctor \\ \hline
-        \textbf{Goal in Context} & To allow doctors to securely access the hospital management system. \\ \hline
-        \textbf{Preconditions} & Doctor must be registered in the system. \\ \hline
-        \textbf{Trigger} & Doctor navigates to the login page and enters credentials. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Doctor enters username and password.
-            \item System verifies credentials.
-            \item Upon successful verification, doctor is redirected to the dashboard.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Invalid credentials — system shows “Incorrect username/password.”
-            \item Network/server error — system prompts retry.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High — secure access is mandatory. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & Every login session. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Doctor Login}
-\end{table}
-
-% --- TABLE: View Schedule ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & View Schedule \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Doctor \\ \hline
-        \textbf{Goal in Context} & To allow doctors to view their consultation schedule and patient appointments. \\ \hline
-        \textbf{Preconditions} & Doctor must be logged in. \\ \hline
-        \textbf{Trigger} & Doctor selects the “View Schedule” option from the dashboard. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item System retrieves doctor’s schedule for the day/week.
-            \item System displays scheduled appointments with patient names and times.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item No appointments — system shows “No scheduled consultations.”
-            \item Network/server error — system prompts retry.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High — essential for planning consultations. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & Daily. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: View Schedule}
-\end{table}
-
-% --- TABLE: Access Patient File ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Access Patient File \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Doctor \\ \hline
-        \textbf{Goal in Context} & To allow doctors to access detailed patient medical files securely. \\ \hline
-        \textbf{Preconditions} & Doctor must be logged in and authorized to access patient files. \\ \hline
-        \textbf{Trigger} & Doctor selects a patient from the schedule or patient list. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item System retrieves patient’s medical file.
-            \item Doctor reviews patient history, previous consultations, and records.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Patient file not found — system shows “File unavailable.”
-            \item Network/server error — system prompts retry.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High — needed for informed consultations. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & For each patient consultation. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Access Patient File}
-\end{table}
-
-\newpage
-
-% --- TABLE: View AI Patient Summary ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & View Patient Summary Generated by AI \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Doctor \\ \hline
-        \textbf{Goal in Context} & To allow doctors to view AI-generated summaries of patient medical data for quick insights. \\ \hline
-        \textbf{Preconditions} & Doctor must be logged in; patient data must exist in the system. \\ \hline
-        \textbf{Trigger} & Doctor selects “AI Patient Summary” for a specific patient. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item System generates summary from patient history and recent data.
-            \item System displays summary including key insights, risk factors.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Patient data incomplete — system shows “Insufficient data.”
-            \item AI processing error — system prompts retry.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & Medium — assists doctors in faster decision-making. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & Often during consultations. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: View AI Patient Summary}
-\end{table}
-
-% --- TABLE: Write Digital Prescription ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Write Digital Prescription \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Doctor \\ \hline
-        \textbf{Goal in Context} & To allow doctors to create and issue digital prescriptions to patients. \\ \hline
-        \textbf{Preconditions} & Doctor must be logged in; patient consultation must be in progress. \\ \hline
-        \textbf{Trigger} & Doctor selects “Write Prescription” for a patient. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Doctor enters prescribed medicines, dosage, and instructions.
-            \item System generates a digital prescription and links it to the patient file.
-            \item Patient can view or download prescription.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Network/server error — system prompts retry.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & High — essential for treatment and record keeping. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & For each consultation. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Write Digital Prescription}
-\end{table}
-
-% --- TABLE: Update Consultancy Status ---
-\begin{table}[htbp]
-    \centering
-    \renewcommand{\arraystretch}{1.3}
-    \setlength{\tabcolsep}{6pt}
-    \begin{tabular}{|p{4cm}|p{10cm}|}
-        \hline
-        \textbf{Use Case} & Update Consultancy Status \\ \hline
-        \textbf{Iteration} & 1, last modification: November 2025 \\ \hline
-        \textbf{Primary Actor} & Doctor \\ \hline
-        \textbf{Goal in Context} & To allow doctors to update the status of consultations (e.g., completed, follow-up required). \\ \hline
-        \textbf{Preconditions} & Doctor must be logged in; consultation must exist. \\ \hline
-        \textbf{Trigger} & Doctor selects “Update Consultancy Status” after consultation. \\ \hline
-        \textbf{Scenario} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Doctor selects the consultation.
-            \item Doctor updates status and adds notes if required.
-            \item System records the updated status in the patient file.
-        \end{enumerate} \\ \hline
-        \textbf{Exceptions} & 
-        \begin{enumerate}[noitemsep,topsep=0pt]
-            \item Network/server error — system prompts retry.
-        \end{enumerate} \\ \hline
-        \textbf{Priority} & Medium — important for workflow tracking. \\ \hline
-        \textbf{When Available} & Release 1.0 \\ \hline
-        \textbf{Frequency of Use} & After each consultation. \\ \hline
-    \end{tabular}
-    \caption{Use Case Template: Update Consultancy Status}
-\end{table}
-
+\clearpage
 \section{Activity Diagram}
 An Activity Diagram is a behavioral diagram in the Unified Modeling Language (UML) that represents the dynamic aspects of a system. It illustrates the workflow of activities and actions, showing how control flows from one activity to another within a particular process. Activity diagrams are particularly useful for modeling the functional behavior of a system and understanding how different components interact to complete a process.
 
-In the context of this project, the activity diagram demonstrates the sequence of operations involved in automating and managing the academic routine scheduling process. It visually describes how users (such as coordinators and teachers) interact with the system, how data is processed, and how decisions are made during routine generation and adjustment.
+In the context of this project, the activity diagram demonstrates the sequence of operations involved in automating and managing the hospital appointment and consultation process. It visually describes how users (such as patients, doctors, and administrators) interact with the system, how data is processed, and how decisions are made during appointment booking, patient consultation, diagnosis, prescription management, and payment processing.
 
 The diagram typically includes:
 \begin{itemize}
@@ -486,9 +250,9 @@ The diagram typically includes:
     \item \textbf{Final Node:} Marks the completion of the process or workflow.
 \end{itemize}
 
-For the proposed Routine Management System, the activity diagram helps to:
+For the proposed Hospital Management System, the activity diagram helps to:
 \begin{itemize}
-    \item Clearly depict the overall workflow of scheduling and routine optimization.
+    \item Clearly depict the overall workflow of hospital operations.
     \item Identify the major user interactions and system responses.
     \item Highlight decision points where human input or AI-based optimization occurs.
     \item Provide a foundation for implementing and testing system functionalities.
@@ -498,19 +262,13 @@ Thus, the activity diagram serves as a crucial tool for visualizing the logical 
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/doctor_activity_diagram.png}
-    \caption{Activity Diagram for Doctor}
-    \label{fig:doctor_activity}
+    \includegraphics[width=0.95\textwidth]{images/activity_final.png}
+    \caption{Activity Diagram}
+    \label{fig:activity_diagram}
 \end{figure}
 
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.80\textwidth]{images/patient_activity_drawio.png}
-    \caption{Activity Diagram for Patient}
-    \label{fig:patient_activity}
-\end{figure}
-
-\section{Static model – class diagram}
+\clearpage
+\section{Static Model – Class Diagram}
 The class diagram is a representation that portrays the system in a static and structural manner, providing a visual depiction of the relationships between classes and the attributes, functions, and associations of each class. Unlike dynamic diagrams that depict the interactions between components, the class diagram focuses on the static structure of the system. In the class diagram of our hospital management system, the Patient class serves as the central element, storing personal and medical information of patients. The Patient class is associated with the Appointment class, which maintains details of bookings with doctors. Each Appointment has a compositional relationship with the Consultation class, which contains information about the medical consultation, including diagnosis and treatment notes. The Doctor class is linked to Appointment and Consultation, representing the medical staff responsible for patient care. The Prescription class is connected to Consultation, allowing doctors to issue digital prescriptions to patients. The Billing class handles invoice generation and payment processing. Additionally, the AI-Recommender class analyzes patient records and doctor availability to suggest optimal appointment times and treatment recommendations, enhancing overall hospital efficiency and patient care.
 
 \begin{figure}[htbp]
@@ -520,7 +278,8 @@ The class diagram is a representation that portrays the system in a static and s
     \label{fig:class_diagram}
 \end{figure}
 
-\section{Dynamic model – sequence diagram}
+\clearpage
+\subsection{Dynamic Model – Sequence Diagram}
 
 \begin{figure}[htbp]
     \centering
@@ -543,6 +302,8 @@ The class diagram is a representation that portrays the system in a static and s
     \label{fig:consultation}
 \end{figure}
 
+\clearpage
+
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.85\textwidth]{images/ai_summary_generation.png}
@@ -552,11 +313,12 @@ The class diagram is a representation that portrays the system in a static and s
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=1.0\textwidth]{images/billing.png}
+    \includegraphics[width=0.85\textwidth]{images/billing.png}
     \caption{Billing Sequence Diagram}
     \label{fig:billing}
 \end{figure}
 
+\clearpage
 \section{Safety and Security requirements}
 \subsection{Access Requirements}
 \begin{itemize}

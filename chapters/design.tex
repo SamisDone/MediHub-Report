@@ -1,68 +1,158 @@
 \chapter{Design}
 
 \section{Component level design following pattern}
+The following section outlines the structural and behavioral design of the MediHub system, illustrating how data flows through the system and how various components interact to provide the required functionality.
 
-\section{GUI (Graphical User Interface) design}
-The following sections present the Graphical User Interface (GUI) design for the AI-Powered Hospital Management System, categorized by the three primary user roles: Admin, Patient, and Doctor.
+\clearpage
+\section{DFD Diagram}
+Data Flow Diagrams provide a graphical representation of the "flow" of data through the information system, modeling its process aspects.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/dfd1.png}
+    \caption{Consultancy Workflow}
+    \label{fig:dfd1}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/dfd2.png}
+    \caption{Appointment Booking Workflow}
+    \label{fig:dfd2}
+\end{figure}
+
+\clearpage
+\subsection{Component Diagrams}
+The Component Diagram shows the physical structure of the system's code, including software components and the relationships between them.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/comp1.png}
+    \caption{Component Level Design for Medical Records}
+    \label{fig:comp1}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/comp2.png}
+    \caption{Component Level Deisgn for AI Summary}
+    \label{fig:comp2}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/comp3.png}
+    \caption{Component Level Deisgn for Appointment Booking}
+    \label{fig:comp3}
+\end{figure}
+
+\clearpage
+\clearpage
+\section{ER Diagram}
+The ER Diagram illustrates the logical structure of the database and the relationships between various entities such as Patients, Doctors, Appointments, and Records.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/ER.png}
+    \caption{Entity Relationship Diagram (ERD)}
+    \label{fig:er_diagram}
+\end{figure}
+
+\subsection{Structure Diagram}
+The Structure Diagram provides a high-level view of the system's architectural organization and foundational framework.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/structure.png}
+    \caption{Structure Chart for MediHub}
+    \label{fig:structure_diagram}
+\end{figure}
+
+\clearpage
+
+\clearpage
+\section{UX design}
+The following sections present the User Experience (UX) design for the MediHub system. We first showcase the public-facing landing page, followed by specialized interfaces for the Admin, Patient, and Doctor roles.
+
+\subsection{Public Landing Interface}
+The landing page serves as the entry point for all users, providing a professional overview of MediHub's services, features, and an easy gateway to the login and registration portals.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1.0\textwidth]{images/landing.png}
+    \caption{MediHub Public Landing Page}
+    \label{fig:landing_page}
+\end{figure}
+
+\clearpage
 
 \subsection{Admin Interface}
 The Admin Panel provides comprehensive oversight of hospital operations, including analytics, billing management, and system status monitoring.
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/admin_dashboard.png}
-    \caption{Admin Dashboard}
-    \label{fig:admin_dashboard}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/admin_dashboard.png}
+        \caption{Admin Dashboard Overview}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/admin_analytics.png}
+        \caption{Analytics and Data Insights}
+    \end{minipage}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/admin_analytics.png}
-    \caption{Admin Analytics and Data Overview}
-    \label{fig:admin_analytics}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/admin_billing.png}
+        \caption{Billing Management System}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/admin_system_status.png}
+        \caption{System Health Monitoring}
+    \end{minipage}
 \end{figure}
 
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/admin_billing.png}
-    \caption{Admin Billing Management}
-    \label{fig:admin_billing}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/admin_system_status.png}
-    \caption{Admin System Health and Status}
-    \label{fig:admin_status}
-\end{figure}
-
-\newpage
+\clearpage
 
 \subsection{Patient Interface}
-The Patient Interface is designed for ease of use, allowing patients to manage their appointments, view medical history, and handle billing documents.
+The Patient Interface is optimized for personal healthcare management, allowing users to register, book appointments, and view their medical history with ease.
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/billing.png}
-    \caption{Patient Billing and Invoice View}
-    \label{fig:patient_billing}
+    \includegraphics[width=0.8\textwidth]{images/patient_signup.png}
+    \caption{Patient Account Registration}
+    \label{fig:patient_signup_gui}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/patient_registration.png}
-    \caption{Patient Registration Interface}
-    \label{fig:patient_registration_gui}
+    \includegraphics[width=0.8\textwidth]{images/patient_dashboard.png}
+    \caption{Patient Personal Dashboard}
+    \label{fig:patient_dashboard_gui}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/appointment_booking.png}
-    \caption{Patient Appointment Booking Interface}
-    \label{fig:patient_booking_gui}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/patient_appointment_booking.png}
+        \caption{Appointment Selection}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/patient_my_appointment.png}
+        \caption{Managed Appointments View}
+    \end{minipage}
 \end{figure}
 
-\newpage
+
+
+\clearpage
 
 \subsection{Doctor Interface}
 The Doctor Interface focuses on clinical efficiency, providing quick access to patient records, AI-generated summaries, and digital prescription tools.
@@ -76,42 +166,40 @@ The Doctor Interface focuses on clinical efficiency, providing quick access to p
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/doctor_dashboard.png}
-    \caption{Doctor Dashboard and Appointment Overview}
-    \label{fig:doctor_dashboard}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/doctor_dashboard.png}
+        \caption{Doctor Dashboard Overview}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/doctor_available.png}
+        \caption{Availability Management}
+    \end{minipage}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/doctor_available.png}
-    \caption{Doctor Availability Management}
-    \label{fig:doctor_availability}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/doctor_patient_queue.png}
+    \includegraphics[width=0.8\textwidth]{images/doctor_patient_queue.png}
     \caption{Doctor Patient Queue View}
-    \label{fig:doctor_queue}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/doctor_ai_summary.png}
+    \includegraphics[width=0.8\textwidth]{images/doctor_ai_summary.png}
     \caption{AI-Powered Patient Record Summary}
-    \label{fig:doctor_ai_summary}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/doctor_prescription.png}
-    \caption{Digital Prescription Writing Interface}
-    \label{fig:doctor_prescription}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/doctor_view_prescription.png}
-    \caption{Doctor View of Issued Prescription}
-    \label{fig:doctor_view_prescription}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/doctor_prescription.png}
+        \caption{Prescription Writing}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/doctor_view_prescription.png}
+        \caption{View Issued Prescription}
+    \end{minipage}
 \end{figure}

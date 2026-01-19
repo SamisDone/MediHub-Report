@@ -1,9 +1,9 @@
 \chapter{Testing and sustainability plan}
 
-\section{Requirements/specifications-based system level test cases}
+\section{Requirements/Specifications-Based System-Level Test Cases}
 
 % Table 6.1
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{System Requirements Specification}
 \label{tab:system_requirements}
@@ -17,20 +17,11 @@ Provide role-based access for patients, doctors, and admin. &
 Must &
 Ensures users are redirected to role-specific dashboards. \\
 \hline
-R-Doctor-01 &
-Doctors can define their consultation time slots. &
-Must &
-Enables doctors to manage their availability dynamically. \\
+R-Doctor-01 & Doctors can define their consultation time slots. & Must & Enables doctors to manage their availability dynamically. \\
 \hline
-R-Patient-01 &
-Patients can  book appointments only within available doctor slots. &
-Must &
-Prevents appointment conflicts and invalid bookings. \\
+R-Patient-01 & Patients can book appointments only within available doctor slots. & Must & Prevents appointment conflicts and invalid bookings. \\
 \hline
-R-Patient-03 &
-Patients can  upload their medical records . &
-Must &
-Enables digital storage and management of patient documents. \\
+R-Patient-03 & Patients can upload their medical records. & Must & Enables digital storage and management of patient documents. \\
 \hline
 R-Doctor-02 &
 Restrict access to patient medical records to authorized doctors only. &
@@ -55,7 +46,7 @@ Provides AI-assisted insights to help doctors and patients quickly understand ke
 \end{tabular}
 \end{table}
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
 \hline
@@ -73,51 +64,41 @@ Provides AI-assisted insights to help doctors and patients quickly understand ke
 \hline
 \textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
 \hline
-TC-Auth-01 & User Registration with Role & 
+TC-Auth-01 & User Registration with Role &
 \begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
 \item Go to Registration Page
 \item Enter credentials
-\item Select role 
+\item Select role
 \item Click Register
 \item Verify email
 \end{enumerate} &
-Register
--Page.tsx
-Email
-
-Password
-
-Role
- & 
-Account created and verification email sent & 
-As Expected & 
+RegisterPage.tsx, Email, Password, Role &
+Account created and verification email sent &
+As Expected &
 Passed \\
 \hline
-TC-Auth-02 & Login \& Role-Based Redirection & 
+TC-Auth-02 & Login \& Role-Based Redirection &
 \begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
 \item Open Login Page
 \item Enter valid credentials
 \item Click Login
 \end{enumerate} &
-LoginPage.tsx
-Email
-Password
- & 
-Redirected to Admin Dashboard /Doctor Dasboard /Patient Doashboard as per registered role & 
-As Expected & 
+LoginPage.tsx, Email, Password &
+Redirected to correct dashboard as per role &
+As Expected &
 Passed \\
 \hline
 \end{tabular}
-\caption{Requirements/specifications-based system level test cases}
+\caption{User Authentication Test Cases}
 \end{table}
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
 \hline
 \multicolumn{2}{|p{3.8cm}|}{\textbf{Project Name}} & \multicolumn{5}{p{10.5cm}|}{MediHub} \\
 \hline
-\multicolumn{2}{|p{3.8cm}|}{\textbf{Module Name}} & \multicolumn{5}{p{10.5cm}|}{Doctor Availibility Management} \\
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Module Name}} & \multicolumn{5}{p{10.5cm}|}{Doctor Availability Management} \\
 \hline
 \multicolumn{2}{|p{3.8cm}|}{\textbf{Created By}} & \multicolumn{5}{p{10.5cm}|}{Ayesha Labiba} \\
 \hline
@@ -125,11 +106,11 @@ Passed \\
 \hline
 \multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Creation}} & \multicolumn{5}{p{10.5cm}|}{15-01-2026} \\
 \hline
-\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Review}} & \multicolumn{5}{p{12.5cm}|}{17-01-2026} \\
+\multicolumn{2}{|p{3.8cm}|}{\textbf{Date of Review}} & \multicolumn{5}{p{10.5cm}|}{17-01-2026} \\
 \hline
 \textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
 \hline
-TC-Doc-01 & Add Consultation Slot & 
+TC-Doc-01 & Add Consultation Slot &
 \begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
 \item Login as Doctor
 \item Open availability.tsx
@@ -137,23 +118,16 @@ TC-Doc-01 & Add Consultation Slot &
 \item Enter day \& time
 \item Save
 \end{enumerate} &
-Availibility.tsx
-Day
-
-Start
-
-End
-
- & 
-Slot added successfully & 
-As Expected & 
+Availability.tsx, Day, Start, End &
+Slot added successfully &
+As Expected &
 Passed \\
 \hline
 \end{tabular}
-\caption{Requirements/specifications-based system level test cases}
+\caption{Doctor Availability Management Test Cases}
 \end{table}
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
 \hline
@@ -171,35 +145,29 @@ Passed \\
 \hline
 \textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
 \hline
-TC-Pat-01 & Book Available Slot & 
+TC-Pat-01 & Book Available Slot &
 \begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
-
-\item Open 'Schedule Appointment'page
+\item Open 'Schedule Appointment' page
 \item Select available slot
 \item Confirm booking
 \end{enumerate} &
-SlotPage.tsx
-Doctor
-Date
-Time
- & 
-Appointment booked successfully & 
-As Expected & 
+SlotPage.tsx, Doctor, Date, Time &
+Appointment booked successfully &
+As Expected &
 Passed \\
 \hline
-TC-Pat-03 & Concurrent Booking & 
+TC-Pat-03 & Concurrent Booking &
 Multiple patients attempt booking same slot simultaneously &
-SlotPage.tsx
- & 
-Only one booking allowed & 
-As Expected & 
+SlotPage.tsx &
+Only one booking allowed &
+As Expected &
 Passed \\
 \hline
 \end{tabular}
-\caption{Requirements/specifications-based system level test cases}
+\caption{Appointment Management Test Cases}
 \end{table}
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
 \hline
@@ -217,39 +185,31 @@ Passed \\
 \hline
 \textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
 \hline
-TC-Rec-01 & Upload Medical Record & 
+TC-Rec-01 & Upload Medical Record &
 \begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
-
 \item Open Medical Records
 \item Upload file
-
 \end{enumerate} &
-MedicalRecord
-  -Page.tsx    
-
-File
-Category
- & 
-Record uploaded and stored securely & 
-As Expected & 
+MedicalRecordPage.tsx, File, Category &
+Record uploaded and stored securely &
+As Expected &
 Passed \\
 \hline
-TC-Rec-02 & Doctor Views Assigned Patient Record & 
+TC-Rec-02 & Doctor Views Assigned Patient Record &
 \begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
 \item Open patient list
 \item Select a Patient profile
 \end{enumerate} &
-MedicalRecord
--page.tsx
- & 
-Record visible & 
-As Expected & 
+MedicalRecordPage.tsx &
+Record visible &
+As Expected &
 Passed \\
 \hline
 \end{tabular}
-\caption{Requirements/specifications-based system level test cases}
+\caption{Medical Record Management Test Cases}
 \end{table}
-\begin{table}[htbp]
+
+\begin{table}[H]
 \centering
 \begin{tabular}{|p{1.8cm}|p{2cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{1.5cm}|p{1cm}|}
 \hline
@@ -267,25 +227,23 @@ Passed \\
 \hline
 \textbf{Test Case ID} & \textbf{Scenario} & \textbf{Steps} & \textbf{Test Data} & \textbf{Expected Result} & \textbf{Actual Result} & \textbf{Status} \\
 \hline
-TC-AI-01 & Generate AI Summary & 
+TC-AI-01 & Generate AI Summary &
 \begin{enumerate}[leftmargin=*, nosep, topsep=0pt]
 \item Select Medical Record
 \item Click "Generate Summary"
 \end{enumerate} &
-MedicalRecord
--Page.tsx
- & 
-AI-generated summary displayed & 
-As Expected & 
+MedicalRecordPage.tsx &
+AI-generated summary displayed &
+As Expected &
 Passed \\
 \hline
 \end{tabular}
-\caption{Requirements/specifications-based system level test cases}
+\caption{AI Summary Generation Test Cases}
 \end{table}
 
-\section{Traceability of test cases to use cases}
+\section{Traceability of Test Cases to Use Cases}
 
-\begin{table}[h!]
+\begin{table}[H]
     \centering
     \caption{Traceability of test cases to use cases}
     \footnotesize
@@ -311,180 +269,323 @@ Passed \\
         \hline
     \end{tabular}
 \end{table}
-\section{Techniques used for test generation}
+\clearpage
+\subsection{Techniques Used for Test Generation}
+The test suite for MediHub was developed using a combination of systematic testing techniques to ensure comprehensive coverage of functional and non-functional requirements. The following techniques were employed to generate test cases that validate both expected behaviors and edge cases:
 
-\section{Assessment of the goodness of the test suite}
+\subsection{Requirements-Based Testing}
+Requirements-based testing formed the foundation of our test generation approach. Each functional requirement documented in the Software Requirements Specification (SRS) was systematically analyzed to derive corresponding test cases.
 
-\section{Application Programming Interface (API)}
+\begin{enumerate}
+    \item Each requirement (R-Auth-01, R-Auth-02, R-Doctor-01, R-Doctor-02, R-Patient-01, R-Patient-03, R-AI-01) was reviewed and understood thoroughly
+    \item For each requirement, we identified the expected system behavior and success criteria
+    \item Test cases were created to verify that the system meets each requirement specification
+    \item A traceability matrix was maintained to ensure every requirement has at least one corresponding test case
+    \item Test case IDs were mapped directly to requirement IDs for easy tracking
+\end{enumerate}
 
-This section presents the key API endpoints and their corresponding responses used in the system.
+\subsection{Boundary Value Analysis}
+Boundary value analysis was employed to test values at the boundaries of equivalence classes, as errors often occur at these edges rather than in the middle of ranges.
 
-% -------- Login API --------
-\begin{figure}[htbp]
+\textbf{Process:}
+\begin{enumerate}
+    \item Identified all input fields with numeric or date/time constraints
+    \item Determined the valid range boundaries for each field
+    \item Created test cases using values at the boundaries, just inside boundaries, and just outside boundaries
+    \item Applied the technique to both lower and upper bounds
+\end{enumerate}
+
+\textbf{Examples applied in MediHub:}
+\begin{itemize}
+    \item \textbf{Appointment booking date:} Testing with past dates (invalid), today (valid), future dates (valid)
+\end{itemize}
+
+\subsection{State Transition Testing}
+State transition testing was used to validate that the system correctly handles transitions between different states based on user actions and system events.
+
+\textbf{Process:}
+\begin{enumerate}
+    \item All possible states were identified for each module
+    \item Valid and invalid transitions between states were documented
+    \item Test cases were designed to cover all valid transitions
+    \item Additional test cases were created to verify that invalid transitions are properly prevented
+\end{enumerate}
+
+\textbf{Examples applied in MediHub:}
+\begin{itemize}
+    \item \textbf{User authentication flow:} Testing transitions from logged out $\rightarrow$ registration $\rightarrow$ email verification $\rightarrow$ logged in $\rightarrow$ role-specific dashboard
+\end{itemize}
+
+\subsection{Unit Testing}
+Unit testing was performed to verify individual components and functions in isolation, ensuring each unit of code works correctly before integration. Three critical unit tests were implemented focusing on core validation and business logic functions.
+
+\textbf{Unit tests implemented:}
+\begin{itemize}
+    \item \textbf{Email Validation Function:} Tests verify that the email validation function correctly identifies valid email formats and rejects invalid ones including missing components, incorrect syntax, and empty strings
+    \item \textbf{Password Strength Checker:} Tests validate that password strength is correctly classified as strong, medium, or weak based on length, character variety, and special character inclusion
+    \item \textbf{Time Slot Overlap Detection:} Tests ensure that the system can correctly detect when two appointment time slots overlap and prevent double-booking
+\end{itemize}
+
+\subsection{Manual Testing}
+Two comprehensive manual testing sessions were conducted to validate complete workflows through human interaction with the system. Manual testing is essential for evaluating user experience, interface usability, and complex scenarios that are difficult to automate.
+
+\subsubsection{Manual Test 1: User Registration and Authentication Flow}
+This manual test validated the complete user onboarding process from registration through email verification to successful login and dashboard access.
+
+\textbf{Process:}
+\begin{enumerate}
+    \item A test environment was set up with a clean database
+    \item Test data (email, password, role) was prepared in advance
+    \item The tester manually navigated to the registration page
+    \item All registration form fields were filled with test data
+    \item Form submission was performed and the response was observed
+    \item The tester checked the email inbox for verification message
+    \item The verification link was clicked to activate the account
+    \item Login credentials were entered on the login page
+    \item The system's redirection behavior was verified based on the user role
+    \item Each step was documented with screenshots and observations
+\end{enumerate}
+
+
+
+\subsubsection{Manual Test 2: End-to-End Appointment Booking}
+This manual test validated the complete appointment workflow involving both doctor and patient roles, testing the interaction between different user types.
+
+\textbf{Process:}
+\begin{enumerate}
+    \item The tester logged in as a doctor user
+    \item Navigated to the availability management page
+    \item Created multiple time slots with different days and times
+    \item Verified that slots were saved and displayed correctly
+    \item Logged out from the doctor account
+    \item Logged in as a patient user
+    \item Browsed available doctors and their time slots
+    \item Selected a specific slot and initiated booking
+    \item Completed the booking confirmation process
+    \item Verified that confirmation messages appeared for both users
+    \item Checked that the booked slot no longer appeared as available
+    \item Logged back in as doctor to verify the appointment appeared in their schedule
+\end{enumerate}
+
+
+
+Manual testing provided insights into user experience aspects that automated tests cannot easily capture, such as interface intuitiveness, visual feedback quality, and overall workflow smoothness.
+
+\subsection{Automated Testing}
+Two automated test suites were implemented to enable continuous regression testing and rapid validation of system functionality. Automated tests can be executed repeatedly without manual intervention, making them ideal for frequent testing during development.
+
+\subsubsection{Automated Test Suite 1: Authentication Integration Tests}
+This test suite automates the validation of user registration and login functionality, ensuring authentication mechanisms work correctly across code changes.
+
+\begin{itemize}
+    \item TC-Auth-01: User registration with role selection, including form validation and verification email triggering
+    \item TC-Auth-02: Login process with role-based redirection to appropriate dashboards
+    \item Form field validation error handling
+    \item Session state management after successful login
+\end{itemize}
+
+\subsubsection{Automated Test Suite 2: Appointment and Record Management}
+\begin{itemize}
+    \item TC-Pat-01: Patient booking available slots with real-time availability checking
+    \item TC-Rec-02: Doctor viewing assigned patient records with proper authorization checks
+\end{itemize}
+
+\subsection{Load Testing Process}
+\begin{enumerate}
+    \item  A JMeter test plan was created to simulate multiple users attempting to book the same appointment slot simultaneously
+    \item  20 virtual users (threads) were configured to represent concurrent patients attempting to book
+    \item POST requests were configured to target the appointment booking endpoint with identical booking data (same doctor, date, and time)
+    \item \textbf{The} test plan was executed multiple times to ensure consistent results
+    \item \textbf{Database Verification:} After test completion, the database was checked to confirm only one booking record was created
+\end{enumerate}
+
+\subsection{Testing with Jenkins}
+Jenkins was configured to automate the entire testing pipeline, enabling continuous testing and integration. This ensures that every code change is automatically validated before being merged into the main codebase, maintaining high code quality throughout the development lifecycle.
+
+\begin{itemize}
+    \item Source code is pulled from the Git repository
+    \item All project dependencies are installed using package manager
+    \item All three unit tests are executed
+    \item Both automated test suites are executed
+    \item Tests verify component interactions
+\end{itemize}
+
+\clearpage
+\section{Assessment of the Goodness of the Test Suite}
+\begin{itemize}
+   
+\item\textbf{Coverage:}
+The test suite provides comprehensive coverage of both functional and non-functional requirements. It includes unit, integration, system, and load tests that collectively validate authentication, appointment management, role-based access, and concurrency scenarios, ensuring critical system paths and edge cases are tested.
+
+\item\textbf{Maintainability:}
+The test suite is well-structured and modular, using automated integration tests and manual test cases. The use of automation allows tests to be easily updated and reused as the system evolves.
+
+\item\textbf{Traceability:}
+Strong traceability is maintained by mapping each test case directly to corresponding requirement IDs from the SRS. A traceability matrix ensures that all requirements are verified and simplifies impact analysis when requirements change.
+
+\item\textbf{Effectiveness:}
+The test suite effectively detects functional defects, boundary-related errors, invalid state transitions, and concurrency issues. The combination of manual, automated, and load testing improves defect detection accuracy and ensures reliable system behavior under real-world usage conditions.
+
+\end{itemize}
+
+\section{Application Program Interface (API)}
+This section details the core RESTful API endpoints that power MediHub, including request formats and sample responses.
+
+\subsection{Authentication \& Security}
+These endpoints handle user onboarding, secure login, and account verification.
+
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/login1.png}
-    \caption{POST /auth/login – User login API endpoint}
-    \label{fig:api-auth-login-endpoint}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/login1.png}
+        \caption{POST /auth/login – Endpoint}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/login2.png}
+        \caption{POST /auth/login – Response}
+    \end{minipage}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/login2.png}
-    \caption{POST /auth/login – API response after successful authentication}
-    \label{fig:api-auth-login-response}
+    \includegraphics[width=0.7\textwidth]{images/verification_mail.png}
+    \caption{POST /auth/verify-email – Verification Flow}
 \end{figure}
 
-% -------- Email Verification --------
-\begin{figure}[htbp]
+\clearpage
+\subsection{Appointments \& Availability}
+These endpoints manage the complex scheduling logic, allowing patients to book slots and doctors to manage their time.
+
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/verification_mail.png}
-    \caption{POST /auth/verify-email – Email verification endpoint}
-    \label{fig:api-auth-verify-email}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/appointment1.png}
+        \caption{GET /appointments – Endpoint}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/appointment1.1.png}
+        \caption{GET /appointments – Response}
+    \end{minipage}
 \end{figure}
 
-% -------- Appointments (GET) --------
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/appointment1.png}
-    \caption{GET /firestore/appointments – Retrieve list of appointments endpoint}
-    \label{fig:api-appointments-list-endpoint}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/get_doc_availability.png}
+        \caption{GET /availability – Endpoint}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/get_doc_availability_1.png}
+        \caption{GET /availability – Response}
+    \end{minipage}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/appointment1.1.png}
-    \caption{GET /firestore/appointments – API response containing appointment data}
-    \label{fig:api-appointments-list-response}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/create_appointment.png}
+        \caption{POST /appointments – Create}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/create_appointment_1.png}
+        \caption{POST /appointments – Response}
+    \end{minipage}
 \end{figure}
 
-% -------- Create Appointment (POST) --------
-\begin{figure}[htbp]
+\clearpage
+\subsection{Medical Records \& AI Summarization}
+Endpoints for digital health record management and AI-powered data processing.
+
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/create_appointment.png}
-    \caption{POST /firestore/appointments – Create appointment API endpoint}
-    \label{fig:api-appointments-create-endpoint}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/list_medical_report_1.png}
+        \caption{GET /medical\_records – List}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/list_medical_report_2.png}
+        \caption{GET /medical\_records – Response}
+    \end{minipage}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/create_appointment_1.png}
-    \caption{POST /firestore/appointments – API response after appointment creation}
-    \label{fig:api-appointments-create-response}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/create_prescription.png}
+        \caption{POST /prescriptions – Create}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/create_prescription_1.png}
+        \caption{POST /prescriptions – Response}
+    \end{minipage}
 \end{figure}
 
-% -------- Get Appointment Details --------
-\begin{figure}[htbp]
+\clearpage
+\subsection{Billing \& Notifications}
+Handles financial transactions and real-time user alerting.
+
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/get_apt.png}
-    \caption{GET /firestore/appointments/{id} – Appointment details retrieval endpoint}
-    \label{fig:api-appointments-details-endpoint}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/list_bill.png}
+        \caption{GET /bills – List}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/list_bill_1.png}
+        \caption{GET /bills – Response}
+    \end{minipage}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{images/get_apt_1.png}
-    \caption{GET /firestore/appointments/{id} – API response for appointment details}
-    \label{fig:api-appointments-details-response}
-\end{figure}
-
-% -------- Doctor Availability --------
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/get_doc_availability.png}
-    \caption{GET /firestore/availability – Doctor availability retrieval endpoint}
-    \label{fig:api-availability-list-endpoint}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/get_doc_availability_1.png}
-    \caption{GET /firestore/availability – API response with available time slots}
-    \label{fig:api-availability-list-response}
-\end{figure}
-
-% -------- Add Time Slot --------
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/add_time_slot_1.png}
-    \caption{POST /firestore/availability – Add doctor availability time slot endpoint}
-    \label{fig:api-availability-create-endpoint}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/add_time_slot_2.png}
-    \caption{POST /firestore/availability – API response after adding time slot}
-    \label{fig:api-availability-create-response}
-\end{figure}
-
-% -------- Delete Appointment --------
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/del_apt_full.png}
-    \caption{DELETE /firestore/appointments/{id} – Appointment deletion endpoint}
-    \label{fig:api-appointments-delete-endpoint}
-\end{figure}
-
-% -------- Create Prescription --------
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/create_prescription.png}
-    \caption{POST /firestore/prescriptions – Create prescription API endpoint}
-    \label{fig:api-prescription-create-endpoint}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/create_prescription_1.png}
-    \caption{POST /firestore/prescriptions – API response after prescription creation}
-    \label{fig:api-prescription-create-response}
-\end{figure}
-
-% -------- Medical Records --------
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/list_medical_report_1.png}
-    \caption{GET /firestore/medical\_records – Medical records listing endpoint}
-    \label{fig:api-medical-records-list-endpoint}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/list_medical_report_2.png}
-    \caption{GET /firestore/medical\_records – API response with medical record data}
-    \label{fig:api-medical-records-list-response}
-\end{figure}
-
-% -------- Billing --------
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/list_bill.png}
-    \caption{GET /firestore/bills – Retrieve billing records endpoint}
-    \label{fig:api-bills-list-endpoint}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/list_bill_1.png}
-    \caption{GET /firestore/bills – API response containing bill information}
-    \label{fig:api-bills-list-response}
-\end{figure}
-
-% -------- Notifications --------
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/notification.png}
-    \caption{GET /firestore/notifications – User notification retrieval endpoint}
-    \label{fig:api-notifications-list-endpoint}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.85\textwidth]{images/notification1.png}
-    \caption{GET /firestore/notifications – API response containing notifications}
-    \label{fig:api-notifications-list-response}
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/notification.png}
+        \caption{GET /notifications – List}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/notification1.png}
+        \caption{GET /notifications – Response}
+    \end{minipage}
 \end{figure}
 
 \section{Sustainability Plan}
+The sustainability of MediHub is ensured through a focus on scalability, flexibility, and robust security measures, allowing the system to grow and adapt to evolving healthcare needs.
+
 \subsection{Scalability}
+MediHub is designed to handle an increasing number of users and medical data without performance degradation:
+\begin{itemize}
+    \item \textbf{Cloud Infrastructure}: By using Firebase and cloud-hosted APIs, the system can scale horizontally to handle high concurrent traffic.
+    \item \textbf{Asynchronous Processing}: AI-based medical summarization and notification services are processed asynchronously to ensure the core UI remain responsive.
+    \item \textbf{Database Optimization}: Indexed queries in Firestore ensure that patient record retrieval remains fast even as the dataset grows into millions of entries.
+\end{itemize}
+
 \subsection{Flexibility / Customization}
+The system’s modular architecture allows for easy customization and integration of new features:
+\begin{itemize}
+    \item \textbf{Pluggable AI Models}: The AI summarization component is decoupled from the main platform, allowing hospital admins to switch or upgrade AI models (e.g., from Gemini to GPT-4) with minimal code changes.
+    \item \textbf{Role-Based Templates}: Custom dashboards can be easily expanded to include new roles such as Pharmacists, Radiologists, or Billing Auditors.
+    \item \textbf{Multilingual Support}: The frontend is built with internationalization in mind, making it easy to adapt the system for different regions and languages.
+\end{itemize}
+
+\subsection{Maintenance and Security}
+Continuous long-term operation is supported by:
+\begin{itemize}
+    \item \textbf{CI/CD Pipelines}: Automated testing via Jenkins ensures that every update is verified for regressions before deployment.
+    \item \textbf{Data Security}: End-to-end encryption for patient records and HIPAA-compliant data handling practices ensure long-term trust and legal compliance.
+\end{itemize}

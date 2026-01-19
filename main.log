@@ -1,0 +1,1554 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.1.19)  19 JAN 2026 13:24
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**c:/Users/user/Desktop/Latex/main.tex
+(c:/Users/user/Desktop/Latex/main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@chapter=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\dvipsnam.def
+File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count284
+\Gm@cntv=\count285
+\c@Gm@tempcnt=\count286
+\Gm@bindingoffset=\dimen151
+\Gm@wd@mp=\dimen152
+\Gm@odd@mp=\dimen153
+\Gm@even@mp=\dimen154
+\Gm@layoutwidth=\dimen155
+\Gm@layoutheight=\dimen156
+\Gm@layouthoffset=\dimen157
+\Gm@layoutvoffset=\dimen158
+\Gm@dimlist=\toks20
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen159
+\ar@mcellbox=\box53
+\extrarowheight=\dimen160
+\NC@list=\toks21
+\extratabsurround=\skip51
+\backup@length=\skip52
+\ar@cellbox=\box54
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen161
+\lightrulewidth=\dimen162
+\cmidrulewidth=\dimen163
+\belowrulesep=\dimen164
+\belowbottomsep=\dimen165
+\aboverulesep=\dimen166
+\abovetopsep=\dimen167
+\cmidrulesep=\dimen168
+\cmidrulekern=\dimen169
+\defaultaddspace=\dimen170
+\@cmidla=\count287
+\@cmidlb=\count288
+\@aboverulesep=\dimen171
+\@belowrulesep=\dimen172
+\@thisruleclass=\count289
+\@lastruleclass=\count290
+\@thisrulewidth=\dimen173
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip53
+\multirow@cntb=\count291
+\multirow@dima=\skip54
+\bigstrutjot=\dimen174
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks22
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip55
+\enit@outerparindent=\dimen175
+\enit@toks=\toks23
+\enit@inbox=\box55
+\enit@count@id=\count292
+\enitdp@description=\count293
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count294
+\float@exts=\toks24
+\float@box=\box56
+\@float@everytoks=\toks25
+\@floatcapt=\box57
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen176
+\captionmargin=\dimen177
+\caption@leftmargin=\dimen178
+\caption@rightmargin=\dimen179
+\caption@width=\dimen180
+\caption@indent=\dimen181
+\caption@parindent=\dimen182
+\caption@hangindent=\dimen183
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count295
+\c@continuedfloat=\count296
+Package caption Info: float package is loaded.
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count297
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count298
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count299
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count300
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen184
+\Hy@linkcounter=\count301
+\Hy@pagecounter=\count302
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count303
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count304
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen185
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count305
+\Field@Width=\dimen186
+\Fld@charsize=\dimen187
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring OFF on input line 6098.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count306
+\c@Item=\count307
+\c@Hfootnote=\count308
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
+\Fld@listcount=\count309
+\c@bookmark@seq@number=\count310
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip56
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count311
+) (main.aux (chapters/executive_summary.aux) (chapters/introduction.aux) (chapters/project_management.aux) (chapters/requirement_specifications.aux) (chapters/architecture.aux) (chapters/design.aux) (chapters/testing.aux) (chapters/acknowledgement.aux) (chapters/references.aux))
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count312
+\scratchdimen=\dimen188
+\scratchbox=\box58
+\nofMPsegments=\count313
+\nofMParguments=\count314
+\everyMPshowfont=\toks26
+\MPscratchCnt=\count315
+\MPscratchDim=\dimen189
+\MPnumerator=\count316
+\makeMPintoPDFobject=\count317
+\everyMPtoPDFconversion=\toks27
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(72.26999pt, 452.9679pt, 72.26999pt)
+* v-part:(T,H,B)=(72.26999pt, 700.50687pt, 72.26999pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=452.9679pt
+* \textheight=700.50687pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-37.0pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring OFF on input line 62.
+(main.out) (main.out)
+\@outlinefile=\write3
+\openout3 = `main.out'.
+
+<images/logo.png, id=315, 648.62325pt x 499.8675pt>
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 73.
+(pdftex.def)             Requested size: 158.54152pt x 122.18257pt.
+ [1
+
+{C:/Users/User/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./images/logo.png>]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 110.
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 110.
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+Overfull \hbox (5.25032pt too wide) in paragraph at lines 112--113
+ []|\T1/cmr/bx/n/8 CGPA| 
+ []
+
+<images/member1.png, id=327, 1504.8722pt x 1449.91687pt>
+File: images/member1.png Graphic file (type png)
+<use images/member1.png>
+Package pdftex.def Info: images/member1.png  used on input line 114.
+(pdftex.def)             Requested size: 36.98866pt x 35.6195pt.
+
+Overfull \hbox (18.05519pt too wide) in paragraph at lines 114--114
+ []|\T1/cmr/m/n/8 u2104002@student.cuet.ac.bd| 
+ []
+
+<images/member2.jpeg, id=328, 556.0775pt x 642.4pt>
+File: images/member2.jpeg Graphic file (type jpg)
+<use images/member2.jpeg>
+Package pdftex.def Info: images/member2.jpeg  used on input line 115.
+(pdftex.def)             Requested size: 36.98866pt x 42.72787pt.
+
+Overfull \hbox (18.05519pt too wide) in paragraph at lines 115--115
+ []|\T1/cmr/m/n/8 u2104008@student.cuet.ac.bd| 
+ []
+
+<images/member3.png, id=329, 154.32657pt x 194.97844pt>
+File: images/member3.png Graphic file (type png)
+<use images/member3.png>
+Package pdftex.def Info: images/member3.png  used on input line 116.
+(pdftex.def)             Requested size: 36.98866pt x 46.73032pt.
+
+Overfull \hbox (18.05519pt too wide) in paragraph at lines 116--116
+ []|\T1/cmr/m/n/8 u2104038@student.cuet.ac.bd| 
+ []
+
+[2
+
+ <./images/member1.png> <./images/member2.jpeg> <./images/member3.png>]
+\openout2 = `chapters/executive_summary.aux'.
+
+ (chapters/executive_summary.tex
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.21 \end{itemize}
+                   [1
+
+
+])
+pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.122 \include{chapters/executive_summary}
+                                           [2] (main.toc [3
+
+
+
+])
+\tf@toc=\write4
+\openout4 = `main.toc'.
+
+ [4] (main.lof [5
+
+])
+\tf@lof=\write5
+\openout5 = `main.lof'.
+
+ [6] (main.lot)
+\tf@lot=\write6
+\openout6 = `main.lot'.
+
+ [7
+
+]
+\openout2 = `chapters/introduction.aux'.
+
+ (chapters/introduction.tex
+Chapter 1.
+[8
+
+
+]
+Overfull \hbox (1.97504pt too wide) in paragraph at lines 42--43
+\T1/cmr/m/n/12 tremely ex-pen-sive ($500K+ im-ple-men-ta-tion) and com-plex, re-quir-ing ex-ten-sive train-
+ []
+
+[9] [10] [11] [12]
+Overfull \hbox (0.32703pt too wide) in paragraph at lines 161--162
+   |[] \T1/cmr/m/n/12 The prac-tice of de-sign-ing in-put prompts to AI lan-guage mod-els to achieve
+ []
+
+) [13]
+\openout2 = `chapters/project_management.aux'.
+
+ (chapters/project_management.tex
+Chapter 2.
+[14
+
+
+
+
+]
+Overfull \hbox (4.61082pt too wide) in paragraph at lines 65--65
+[]\T1/cmr/bx/n/17.28 Hardware and Soft-ware Re-source (Tools/Language)
+ []
+
+[15]
+Overfull \hbox (20.3271pt too wide) in paragraph at lines 110--110
+[]\T1/cmr/bx/n/17.28 Social/Cultural/Environmental Im-pact of the Project 
+ []
+
+[16]) [17]
+\openout2 = `chapters/requirement_specifications.aux'.
+
+ (chapters/requirement_specifications.tex
+Chapter 3.
+
+Overfull \hbox (0.38222pt too wide) in paragraph at lines 26--27
+[]\T1/cmr/bx/n/12 Benefits\T1/cmr/m/n/12 : Cen-tral-ized con-trol, op-er-a-tional in-sights, im-proved ef-fi-ciency, data-driven
+ []
+
+[18
+
+
+
+
+]
+
+LaTeX Warning: Reference `fig:patient_usecase' on page 19 undefined on input line 33.
+
+<images/usecase_entire_system.jpg, id=631, 1129.21875pt x 1880.02374pt>
+File: images/usecase_entire_system.jpg Graphic file (type jpg)
+<use images/usecase_entire_system.jpg>
+Package pdftex.def Info: images/usecase_entire_system.jpg  used on input line 37.
+(pdftex.def)             Requested size: 385.02547pt x 641.03558pt.
+<images/usecase_appointment.jpeg, id=632, 1434.35875pt x 1599.9775pt>
+File: images/usecase_appointment.jpeg Graphic file (type jpg)
+<use images/usecase_appointment.jpeg>
+Package pdftex.def Info: images/usecase_appointment.jpeg  used on input line 44.
+(pdftex.def)             Requested size: 385.02547pt x 429.48509pt.
+<images/usecase_consultation.jpeg, id=633, 1171.37625pt x 1332.98pt>
+File: images/usecase_consultation.jpeg Graphic file (type jpg)
+<use images/usecase_consultation.jpeg>
+Package pdftex.def Info: images/usecase_consultation.jpeg  used on input line 51.
+(pdftex.def)             Requested size: 385.02547pt x 438.13556pt.
+[19
+
+] [20 <./images/usecase_entire_system.jpg>] [21 <./images/usecase_appointment.jpeg>] [22 <./images/usecase_consultation.jpeg>] [23
+
+] [24
+
+] [25]
+Overfull \vbox (21.66025pt too high) has occurred while \output is active []
+
+ [26]
+<images/activity_final.png, id=690, 1242.6425pt x 1458.44875pt>
+File: images/activity_final.png Graphic file (type png)
+<use images/activity_final.png>
+Package pdftex.def Info: images/activity_final.png  used on input line 265.
+(pdftex.def)             Requested size: 430.31812pt x 505.03471pt.
+ [27
+
+] [28 <./images/activity_final.png (PNG copy)>]
+<images/2cd.png, id=699, 1581.91pt x 2788.4175pt>
+File: images/2cd.png Graphic file (type png)
+<use images/2cd.png>
+Package pdftex.def Info: images/2cd.png  used on input line 276.
+(pdftex.def)             Requested size: 362.37569pt x 638.72713pt.
+ [29
+
+] [30 <./images/2cd.png>]
+<images/patient_registration.png, id=710, 556.0775pt x 473.77pt>
+File: images/patient_registration.png Graphic file (type png)
+<use images/patient_registration.png>
+Package pdftex.def Info: images/patient_registration.png  used on input line 286.
+(pdftex.def)             Requested size: 385.02547pt x 328.04385pt.
+<images/appointment_booking.png, id=711, 684.5575pt x 962.59625pt>
+File: images/appointment_booking.png Graphic file (type png)
+<use images/appointment_booking.png>
+Package pdftex.def Info: images/appointment_booking.png  used on input line 293.
+(pdftex.def)             Requested size: 430.31812pt x 605.11693pt.
+<images/consultation.png, id=712, 873.2625pt x 1323.94624pt>
+File: images/consultation.png Graphic file (type png)
+<use images/consultation.png>
+Package pdftex.def Info: images/consultation.png  used on input line 300.
+(pdftex.def)             Requested size: 430.31812pt x 652.39587pt.
+ [31
+
+ <./images/patient_registration.png>] [32 <./images/appointment_booking.png>] [33 <./images/consultation.png>]
+<images/ai_summary_generation.png, id=728, 864.22874pt x 945.5325pt>
+File: images/ai_summary_generation.png Graphic file (type png)
+<use images/ai_summary_generation.png>
+Package pdftex.def Info: images/ai_summary_generation.png  used on input line 309.
+(pdftex.def)             Requested size: 385.02547pt x 421.24397pt.
+<images/billing.png, id=729, 796.9775pt x 1234.6125pt>
+File: images/billing.png Graphic file (type png)
+<use images/billing.png>
+Package pdftex.def Info: images/billing.png  used on input line 316.
+(pdftex.def)             Requested size: 385.02547pt x 596.45036pt.
+ [34
+
+ <./images/ai_summary_generation.png>] [35 <./images/billing.png>]) [36
+
+]
+\openout2 = `chapters/architecture.aux'.
+
+ (chapters/architecture.tex
+Chapter 4.
+<images/mvc_architecture.png, id=746, 4082.25125pt x 7176.8125pt>
+File: images/mvc_architecture.png Graphic file (type png)
+<use images/mvc_architecture.png>
+Package pdftex.def Info: images/mvc_architecture.png  used on input line 11.
+(pdftex.def)             Requested size: 362.37569pt x 637.01503pt.
+[37
+
+
+
+
+] [38 <./images/mvc_architecture.png>] [39]) [40]
+\openout2 = `chapters/design.aux'.
+
+ (chapters/design.tex
+Chapter 5.
+[41
+
+
+
+
+]
+<images/dfd1.png, id=774, 574.145pt x 263.48438pt>
+File: images/dfd1.png Graphic file (type png)
+<use images/dfd1.png>
+Package pdftex.def Info: images/dfd1.png  used on input line 12.
+(pdftex.def)             Requested size: 385.02547pt x 176.69844pt.
+<images/dfd2.png, id=775, 506.39188pt x 303.1325pt>
+File: images/dfd2.png Graphic file (type png)
+<use images/dfd2.png>
+Package pdftex.def Info: images/dfd2.png  used on input line 19.
+(pdftex.def)             Requested size: 385.02547pt x 230.48485pt.
+ [42
+
+ <./images/dfd1.png> <./images/dfd2.png>]
+<images/comp1.png, id=782, 446.66875pt x 427.09563pt>
+File: images/comp1.png Graphic file (type png)
+<use images/comp1.png>
+Package pdftex.def Info: images/comp1.png  used on input line 30.
+(pdftex.def)             Requested size: 385.02547pt x 368.16182pt.
+<images/comp2.png, id=783, 481.8pt x 435.12563pt>
+File: images/comp2.png Graphic file (type png)
+<use images/comp2.png>
+Package pdftex.def Info: images/comp2.png  used on input line 37.
+(pdftex.def)             Requested size: 385.02547pt x 347.7358pt.
+<images/comp3.png, id=784, 442.65375pt x 424.58624pt>
+File: images/comp3.png Graphic file (type png)
+<use images/comp3.png>
+Package pdftex.def Info: images/comp3.png  used on input line 44.
+(pdftex.def)             Requested size: 385.02547pt x 369.32874pt.
+ [43
+
+ <./images/comp1.png>] [44 <./images/comp2.png>] [45 <./images/comp3.png>]
+<images/ER.png, id=800, 519.44063pt x 586.19pt>
+File: images/ER.png Graphic file (type png)
+<use images/ER.png>
+Package pdftex.def Info: images/ER.png  used on input line 56.
+(pdftex.def)             Requested size: 385.02547pt x 434.49832pt.
+<images/structure.png, id=801, 724.7075pt x 250.43562pt>
+File: images/structure.png Graphic file (type png)
+<use images/structure.png>
+Package pdftex.def Info: images/structure.png  used on input line 66.
+(pdftex.def)             Requested size: 385.02547pt x 133.05505pt.
+ [46
+
+
+ <./images/ER.png>] [47 <./images/structure.png>]
+<images/landing.png, id=813, 951.05313pt x 438.13687pt>
+File: images/landing.png Graphic file (type png)
+<use images/landing.png>
+Package pdftex.def Info: images/landing.png  used on input line 82.
+(pdftex.def)             Requested size: 452.9679pt x 208.67874pt.
+ [48
+
+
+ <./images/landing.png>]
+<images/admin_dashboard.png, id=819, 1444.64719pt x 729.47531pt>
+File: images/admin_dashboard.png Graphic file (type png)
+<use images/admin_dashboard.png>
+Package pdftex.def Info: images/admin_dashboard.png  used on input line 96.
+(pdftex.def)             Requested size: 217.42265pt x 109.78389pt.
+<images/admin_analytics.png, id=820, 1443.89438pt x 727.21687pt>
+File: images/admin_analytics.png Graphic file (type png)
+<use images/admin_analytics.png>
+Package pdftex.def Info: images/admin_analytics.png  used on input line 101.
+(pdftex.def)             Requested size: 217.42265pt x 109.49948pt.
+<images/admin_billing.png, id=821, 1444.64719pt x 729.47531pt>
+File: images/admin_billing.png Graphic file (type png)
+<use images/admin_billing.png>
+Package pdftex.def Info: images/admin_billing.png  used on input line 110.
+(pdftex.def)             Requested size: 217.42265pt x 109.78389pt.
+<images/admin_system_status.png, id=822, 1442.38875pt x 730.98094pt>
+File: images/admin_system_status.png Graphic file (type png)
+<use images/admin_system_status.png>
+Package pdftex.def Info: images/admin_system_status.png  used on input line 115.
+(pdftex.def)             Requested size: 217.42265pt x 110.1778pt.
+ [49
+
+ <./images/admin_dashboard.png> <./images/admin_analytics.png> <./images/admin_billing.png> <./images/admin_system_status.png>]
+<images/patient_signup.png, id=831, 950.04938pt x 441.65pt>
+File: images/patient_signup.png Graphic file (type png)
+<use images/patient_signup.png>
+Package pdftex.def Info: images/patient_signup.png  used on input line 127.
+(pdftex.def)             Requested size: 362.37569pt x 168.45546pt.
+<images/patient_dashboard.png, id=832, 949.5475pt x 443.15562pt>
+File: images/patient_dashboard.png Graphic file (type png)
+<use images/patient_dashboard.png>
+Package pdftex.def Info: images/patient_dashboard.png  used on input line 134.
+(pdftex.def)             Requested size: 362.37569pt x 169.11765pt.
+<images/patient_appointment_booking.png, id=833, 951.05313pt x 445.16313pt>
+File: images/patient_appointment_booking.png Graphic file (type png)
+<use images/patient_appointment_booking.png>
+Package pdftex.def Info: images/patient_appointment_booking.png  used on input line 143.
+(pdftex.def)             Requested size: 217.42265pt x 101.76723pt.
+<images/patient_my_appointment.png, id=834, 957.5775pt x 435.12563pt>
+File: images/patient_my_appointment.png Graphic file (type png)
+<use images/patient_my_appointment.png>
+Package pdftex.def Info: images/patient_my_appointment.png  used on input line 148.
+(pdftex.def)             Requested size: 217.42265pt x 98.79536pt.
+ [50
+
+ <./images/patient_signup.png> <./images/patient_dashboard.png>] [51 <./images/patient_appointment_booking.png> <./images/patient_my_appointment.png>]
+<images/doctor_signup.png, id=847, 1444.64719pt x 730.98094pt>
+File: images/doctor_signup.png Graphic file (type png)
+<use images/doctor_signup.png>
+Package pdftex.def Info: images/doctor_signup.png  used on input line 162.
+(pdftex.def)             Requested size: 385.02547pt x 194.81325pt.
+<images/doctor_dashboard.png, id=848, 1444.64719pt x 729.47531pt>
+File: images/doctor_dashboard.png Graphic file (type png)
+<use images/doctor_dashboard.png>
+Package pdftex.def Info: images/doctor_dashboard.png  used on input line 171.
+(pdftex.def)             Requested size: 217.42265pt x 109.78389pt.
+<images/doctor_available.png, id=849, 1444.64719pt x 728.7225pt>
+File: images/doctor_available.png Graphic file (type png)
+<use images/doctor_available.png>
+Package pdftex.def Info: images/doctor_available.png  used on input line 176.
+(pdftex.def)             Requested size: 217.42265pt x 109.6706pt.
+<images/doctor_patient_queue.png, id=850, 1444.64719pt x 730.98094pt>
+File: images/doctor_patient_queue.png Graphic file (type png)
+<use images/doctor_patient_queue.png>
+Package pdftex.def Info: images/doctor_patient_queue.png  used on input line 183.
+(pdftex.def)             Requested size: 362.37569pt x 183.35825pt.
+<images/doctor_ai_summary.png, id=851, 1444.64719pt x 732.48656pt>
+File: images/doctor_ai_summary.png Graphic file (type png)
+<use images/doctor_ai_summary.png>
+Package pdftex.def Info: images/doctor_ai_summary.png  used on input line 189.
+(pdftex.def)             Requested size: 362.37569pt x 183.7359pt.
+<images/doctor_prescription.png, id=852, 1444.64719pt x 728.7225pt>
+File: images/doctor_prescription.png Graphic file (type png)
+<use images/doctor_prescription.png>
+Package pdftex.def Info: images/doctor_prescription.png  used on input line 197.
+(pdftex.def)             Requested size: 217.42265pt x 109.6706pt.
+<images/doctor_view_prescription.png, id=853, 1444.64719pt x 730.98094pt>
+File: images/doctor_view_prescription.png Graphic file (type png)
+<use images/doctor_view_prescription.png>
+Package pdftex.def Info: images/doctor_view_prescription.png  used on input line 202.
+(pdftex.def)             Requested size: 217.42265pt x 110.01048pt.
+) [52
+
+ <./images/doctor_signup.png> <./images/doctor_dashboard.png> <./images/doctor_available.png>] [53 <./images/doctor_patient_queue.png> <./images/doctor_ai_summary.png> <./images/doctor_prescription.png> <./images/doctor_view_prescription.png>]
+\openout2 = `chapters/testing.aux'.
+
+ (chapters/testing.tex
+Chapter 6.
+
+Overfull \hbox (26.73888pt too wide) in paragraph at lines 3--3
+[]\T1/cmr/bx/n/17.28 Requirements/Specifications-Based System-Level Test
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 13--13
+[]|\T1/cmr/bx/n/12 Requirement
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 13--13
+[]|\T1/cmr/bx/n/12 Must /
+ []
+
+
+Underfull \hbox (badness 2922) in paragraph at lines 20--21
+\T1/cmr/m/n/12 their avail-abil-ity dy-nam-i-
+ []
+
+
+Underfull \hbox (badness 3803) in paragraph at lines 34--35
+\T1/cmr/m/n/12 per-less pre-scrip-tion man-
+ []
+
+
+Underfull \hbox (badness 1389) in paragraph at lines 39--40
+[]|\T1/cmr/m/n/12 Protects sen-si-tive med-i-cal
+ []
+
+
+Underfull \hbox (badness 4518) in paragraph at lines 39--40
+\T1/cmr/m/n/12 and ad-min-is-tra-tive in-for-
+ []
+
+
+Underfull \hbox (badness 1264) in paragraph at lines 42--42
+\T1/cmr/m/n/12 loaded pa-tient med-i-cal records
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 44--45
+[]|\T1/cmr/m/n/12 Provides AI-assisted in-
+ []
+
+
+Overfull \hbox (52.27614pt too wide) in paragraph at lines 11--47
+ [][] 
+ []
+
+[54
+
+
+
+
+]
+Overfull \vbox (6.0723pt too high) has occurred while \output is active []
+
+ [55]
+Underfull \hbox (badness 10000) in paragraph at lines 65--65
+[]|\T1/cmr/bx/n/12 Test
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 65--65
+[]|\T1/cmr/bx/n/12 Expected
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 65--65
+[]|\T1/cmr/bx/n/12 Actual
+ []
+
+
+Overfull \hbox (8.92563pt too wide) in paragraph at lines 65--66
+[]|\T1/cmr/bx/n/12 Status| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 67--67
+[]|\T1/cmr/m/n/12 TC-
+ []
+
+
+Underfull \hbox (badness 3029) in paragraph at lines 67--67
+[]|\T1/cmr/m/n/12 User Reg-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 67--67
+\T1/cmr/m/n/12 is-tra-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 69--70
+\T1/cmr/m/n/12 is-tra-tion
+ []
+
+
+Underfull \hbox (badness 1406) in paragraph at lines 70--71
+[]\T1/cmr/m/n/12 Enter cre-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 73--74
+[]\T1/cmr/m/n/12 Verify
+ []
+
+
+Overfull \hbox (17.42421pt too wide) in paragraph at lines 75--75
+[]|\T1/cmr/m/n/12 RegisterPage.tsx,
+ []
+
+
+Underfull \hbox (badness 2384) in paragraph at lines 75--75
+\T1/cmr/m/n/12 Email, Pass-
+ []
+
+
+Underfull \hbox (badness 3168) in paragraph at lines 76--76
+[]|\T1/cmr/m/n/12 Account cre-
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 77--77
+[]|\T1/cmr/m/n/12 As Ex-
+ []
+
+
+Overfull \hbox (6.1013pt too wide) in paragraph at lines 78--79
+[]|\T1/cmr/m/n/12 Passed| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+[]|\T1/cmr/m/n/12 TC-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+[]|\T1/cmr/m/n/12 Login
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+\T1/cmr/m/n/12 & Role-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+\T1/cmr/m/n/12 Based
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+\T1/cmr/m/n/12 Redi-rec-
+ []
+
+
+Underfull \hbox (badness 5260) in paragraph at lines 82--83
+[]\T1/cmr/m/n/12 Open Lo-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--85
+[]\T1/cmr/m/n/12 Click Lo-
+ []
+
+
+Overfull \hbox (4.30658pt too wide) in paragraph at lines 86--86
+[]|\T1/cmr/m/n/12 LoginPage.tsx,
+ []
+
+
+Underfull \hbox (badness 2384) in paragraph at lines 86--86
+\T1/cmr/m/n/12 Email, Pass-
+ []
+
+
+Underfull \hbox (badness 1210) in paragraph at lines 87--87
+\T1/cmr/m/n/12 cor-rect dash-
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 88--88
+[]|\T1/cmr/m/n/12 As Ex-
+ []
+
+
+Overfull \hbox (6.1013pt too wide) in paragraph at lines 89--90
+[]|\T1/cmr/m/n/12 Passed| 
+ []
+
+
+Overfull \hbox (26.88011pt too wide) in paragraph at lines 51--92
+ [][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 111--111
+[]|\T1/cmr/bx/n/12 Test
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 111--111
+[]|\T1/cmr/bx/n/12 Expected
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 111--111
+[]|\T1/cmr/bx/n/12 Actual
+ []
+
+
+Overfull \hbox (8.92563pt too wide) in paragraph at lines 111--112
+[]|\T1/cmr/bx/n/12 Status| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+[]|\T1/cmr/m/n/12 TC-Doc-
+ []
+
+
+Underfull \hbox (badness 3930) in paragraph at lines 113--113
+[]|\T1/cmr/m/n/12 Add Con-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+\T1/cmr/m/n/12 sul-ta-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 115--116
+[]\T1/cmr/m/n/12 Login as
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--117
+[]\T1/cmr/m/n/12 Open
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--117
+\T1/cmr/m/n/12 avail-abil-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 117--118
+[]\T1/cmr/m/n/12 Click
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 117--118
+\T1/cmr/m/n/12 "Add
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 117--118
+\T1/cmr/m/n/12 Time
+ []
+
+
+Underfull \hbox (badness 2073) in paragraph at lines 118--119
+[]\T1/cmr/m/n/12 Enter day
+ []
+
+
+Overfull \hbox (7.89586pt too wide) in paragraph at lines 121--121
+[]|\T1/cmr/m/n/12 Availability.tsx,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 121--121
+\T1/cmr/m/n/12 Day, Start,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
+[]|\T1/cmr/m/n/12 Slot added
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 123--123
+[]|\T1/cmr/m/n/12 As Ex-
+ []
+
+
+Overfull \hbox (6.1013pt too wide) in paragraph at lines 124--125
+[]|\T1/cmr/m/n/12 Passed| 
+ []
+
+
+Overfull \hbox (26.88011pt too wide) in paragraph at lines 97--127
+ [][] 
+ []
+
+[56]
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+[]|\T1/cmr/bx/n/12 Test
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+[]|\T1/cmr/bx/n/12 Expected
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+[]|\T1/cmr/bx/n/12 Actual
+ []
+
+
+Overfull \hbox (8.92563pt too wide) in paragraph at lines 146--147
+[]|\T1/cmr/bx/n/12 Status| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/cmr/m/n/12 TC-Pat-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/cmr/m/n/12 Book
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+\T1/cmr/m/n/12 Avail-able
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 150--151
+[]\T1/cmr/m/n/12 Open
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 150--151
+\T1/cmr/m/n/12 'Sched-ule
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 150--151
+\T1/cmr/m/n/12 Ap-point-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 151--152
+[]\T1/cmr/m/n/12 Select
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 151--152
+\T1/cmr/m/n/12 avail-able
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--153
+[]\T1/cmr/m/n/12 Confirm
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 154--154
+[]|\T1/cmr/m/n/12 SlotPage.tsx,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 155--155
+[]|\T1/cmr/m/n/12 Appointment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 155--155
+\T1/cmr/m/n/12 booked suc-
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 156--156
+[]|\T1/cmr/m/n/12 As Ex-
+ []
+
+
+Overfull \hbox (6.1013pt too wide) in paragraph at lines 157--158
+[]|\T1/cmr/m/n/12 Passed| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 159--159
+[]|\T1/cmr/m/n/12 TC-Pat-
+ []
+
+
+Overfull \hbox (0.85123pt too wide) in paragraph at lines 159--159
+[]|\T1/cmr/m/n/12 Concurrent
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 160--160
+[]|\T1/cmr/m/n/12 Multiple
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 160--160
+\T1/cmr/m/n/12 pa-tients
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 160--160
+\T1/cmr/m/n/12 at-tempt
+ []
+
+
+Underfull \hbox (badness 5331) in paragraph at lines 160--160
+\T1/cmr/m/n/12 slot si-mul-ta-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 162--162
+[]|\T1/cmr/m/n/12 Only one
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 162--162
+\T1/cmr/m/n/12 book-ing al-
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 163--163
+[]|\T1/cmr/m/n/12 As Ex-
+ []
+
+
+Overfull \hbox (6.1013pt too wide) in paragraph at lines 164--165
+[]|\T1/cmr/m/n/12 Passed| 
+ []
+
+
+Overfull \hbox (26.88011pt too wide) in paragraph at lines 132--167
+ [][] 
+ []
+
+[57]
+Underfull \hbox (badness 10000) in paragraph at lines 186--186
+[]|\T1/cmr/bx/n/12 Test
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 186--186
+[]|\T1/cmr/bx/n/12 Expected
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 186--186
+[]|\T1/cmr/bx/n/12 Actual
+ []
+
+
+Overfull \hbox (8.92563pt too wide) in paragraph at lines 186--187
+[]|\T1/cmr/bx/n/12 Status| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 188--188
+[]|\T1/cmr/m/n/12 TC-Rec-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 188--188
+[]|\T1/cmr/m/n/12 Upload
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 188--188
+\T1/cmr/m/n/12 Med-i-cal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 190--191
+[]\T1/cmr/m/n/12 Open
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 190--191
+\T1/cmr/m/n/12 Med-i-cal
+ []
+
+
+Overfull \hbox (51.61722pt too wide) in paragraph at lines 193--193
+[]|\T1/cmr/m/n/12 MedicalRecordPage.tsx,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 193--193
+\T1/cmr/m/n/12 File, Cat-e-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 194--194
+[]|\T1/cmr/m/n/12 Record up-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 194--194
+\T1/cmr/m/n/12 loaded and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 194--194
+\T1/cmr/m/n/12 stored se-
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 195--195
+[]|\T1/cmr/m/n/12 As Ex-
+ []
+
+
+Overfull \hbox (6.1013pt too wide) in paragraph at lines 196--197
+[]|\T1/cmr/m/n/12 Passed| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 198--198
+[]|\T1/cmr/m/n/12 TC-Rec-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 198--198
+[]|\T1/cmr/m/n/12 Doctor
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 198--198
+\T1/cmr/m/n/12 Views
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 198--198
+\T1/cmr/m/n/12 As-signed
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 198--198
+\T1/cmr/m/n/12 Pa-tient
+ []
+
+
+Underfull \hbox (badness 7203) in paragraph at lines 200--201
+[]\T1/cmr/m/n/12 Open pa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--202
+[]\T1/cmr/m/n/12 Select a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--202
+\T1/cmr/m/n/12 Pa-tient
+ []
+
+
+Overfull \hbox (48.35414pt too wide) in paragraph at lines 203--203
+[]|\T1/cmr/m/n/12 MedicalRecordPage.tsx| 
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 205--205
+[]|\T1/cmr/m/n/12 As Ex-
+ []
+
+
+Overfull \hbox (6.1013pt too wide) in paragraph at lines 206--207
+[]|\T1/cmr/m/n/12 Passed| 
+ []
+
+
+Overfull \hbox (26.88011pt too wide) in paragraph at lines 172--209
+ [][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 228--228
+[]|\T1/cmr/bx/n/12 Test
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 228--228
+[]|\T1/cmr/bx/n/12 Expected
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 228--228
+[]|\T1/cmr/bx/n/12 Actual
+ []
+
+
+Overfull \hbox (8.92563pt too wide) in paragraph at lines 228--229
+[]|\T1/cmr/bx/n/12 Status| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 230--230
+[]|\T1/cmr/m/n/12 Generate
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 230--230
+\T1/cmr/m/n/12 AI Sum-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 232--233
+[]\T1/cmr/m/n/12 Select
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 232--233
+\T1/cmr/m/n/12 Med-i-cal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 233--234
+[]\T1/cmr/m/n/12 Click
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 233--234
+\T1/cmr/m/n/12 "Gen-er-ate
+ []
+
+
+Overfull \hbox (48.35414pt too wide) in paragraph at lines 235--235
+[]|\T1/cmr/m/n/12 MedicalRecordPage.tsx| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 236--236
+[]|\T1/cmr/m/n/12 AI-generated
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 236--236
+\T1/cmr/m/n/12 sum-mary
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 237--237
+[]|\T1/cmr/m/n/12 As Ex-
+ []
+
+
+Overfull \hbox (6.1013pt too wide) in paragraph at lines 238--239
+[]|\T1/cmr/m/n/12 Passed| 
+ []
+
+
+Overfull \hbox (26.88011pt too wide) in paragraph at lines 214--241
+ [][] 
+ []
+
+[58]
+Overfull \hbox (11.5359pt too wide) in paragraph at lines 250--271
+ [][] 
+ []
+
+[59] [60
+
+]
+Overfull \hbox (2.29869pt too wide) in paragraph at lines 333--334
+\T1/cmr/m/n/12 This man-ual test val-i-dated the com-plete user on-board-ing pro-cess from reg-is-tra-tion through
+ []
+
+[61] [62] [63]
+<images/login1.png, id=980, 1099.10625pt x 376.40625pt>
+File: images/login1.png Graphic file (type png)
+<use images/login1.png>
+Package pdftex.def Info: images/login1.png  used on input line 441.
+(pdftex.def)             Requested size: 217.42265pt x 74.45859pt.
+<images/login2.png, id=981, 943.1235pt x 473.97075pt>
+File: images/login2.png Graphic file (type png)
+<use images/login2.png>
+Package pdftex.def Info: images/login2.png  used on input line 446.
+(pdftex.def)             Requested size: 217.42265pt x 109.2641pt.
+<images/verification_mail.png, id=982, 984.67876pt x 452.892pt>
+File: images/verification_mail.png Graphic file (type png)
+<use images/verification_mail.png>
+Package pdftex.def Info: images/verification_mail.png  used on input line 453.
+(pdftex.def)             Requested size: 317.07614pt x 145.83368pt.
+ [64
+
+ <./images/login1.png> <./images/login2.png>] [65 <./images/verification_mail.png>]
+<images/appointment1.png, id=995, 985.281pt x 499.8675pt>
+File: images/appointment1.png Graphic file (type png)
+<use images/appointment1.png>
+Package pdftex.def Info: images/appointment1.png  used on input line 465.
+(pdftex.def)             Requested size: 217.42265pt x 110.3068pt.
+<images/appointment1.1.png, id=996, 974.4405pt x 387.24675pt>
+File: images/appointment1.1.png Graphic file (type png)
+<use images/appointment1.1.png>
+Package pdftex.def Info: images/appointment1.1.png  used on input line 470.
+(pdftex.def)             Requested size: 217.42265pt x 86.39995pt.
+<images/get_doc_availability.png, id=997, 961.191pt x 368.577pt>
+File: images/get_doc_availability.png Graphic file (type png)
+<use images/get_doc_availability.png>
+Package pdftex.def Info: images/get_doc_availability.png  used on input line 479.
+(pdftex.def)             Requested size: 217.42265pt x 83.37053pt.
+<images/get_doc_availability_1.png, id=998, 946.737pt x 354.123pt>
+File: images/get_doc_availability_1.png Graphic file (type png)
+<use images/get_doc_availability_1.png>
+Package pdftex.def Info: images/get_doc_availability_1.png  used on input line 484.
+(pdftex.def)             Requested size: 217.42265pt x 81.32228pt.
+<images/create_appointment.png, id=999, 961.79324pt x 478.78876pt>
+File: images/create_appointment.png Graphic file (type png)
+<use images/create_appointment.png>
+Package pdftex.def Info: images/create_appointment.png  used on input line 493.
+(pdftex.def)             Requested size: 217.42265pt x 108.23422pt.
+<images/create_appointment_1.png, id=1000, 976.24725pt x 248.127pt>
+File: images/create_appointment_1.png Graphic file (type png)
+<use images/create_appointment_1.png>
+Package pdftex.def Info: images/create_appointment_1.png  used on input line 498.
+(pdftex.def)             Requested size: 217.42265pt x 55.25824pt.
+ [66
+
+ <./images/appointment1.png> <./images/appointment1.1.png> <./images/get_doc_availability.png> <./images/get_doc_availability_1.png> <./images/create_appointment.png> <./images/create_appointment_1.png>]
+<images/list_medical_report_1.png, id=1011, 969.6225pt x 346.896pt>
+File: images/list_medical_report_1.png Graphic file (type png)
+<use images/list_medical_report_1.png>
+Package pdftex.def Info: images/list_medical_report_1.png  used on input line 511.
+(pdftex.def)             Requested size: 217.42265pt x 77.78357pt.
+<images/list_medical_report_2.png, id=1012, 949.74825pt x 398.08725pt>
+File: images/list_medical_report_2.png Graphic file (type png)
+<use images/list_medical_report_2.png>
+Package pdftex.def Info: images/list_medical_report_2.png  used on input line 516.
+(pdftex.def)             Requested size: 217.42265pt x 91.13293pt.
+<images/create_prescription.png, id=1013, 949.74825pt x 458.9145pt>
+File: images/create_prescription.png Graphic file (type png)
+<use images/create_prescription.png>
+Package pdftex.def Info: images/create_prescription.png  used on input line 525.
+(pdftex.def)             Requested size: 217.42265pt x 105.05794pt.
+<images/create_prescription_1.png, id=1014, 938.3055pt x 247.52475pt>
+File: images/create_prescription_1.png Graphic file (type png)
+<use images/create_prescription_1.png>
+Package pdftex.def Info: images/create_prescription_1.png  used on input line 530.
+(pdftex.def)             Requested size: 217.42265pt x 57.35628pt.
+ [67
+
+ <./images/list_medical_report_1.png> <./images/list_medical_report_2.png> <./images/create_prescription.png> <./images/create_prescription_1.png>]
+<images/list_bill.png, id=1023, 965.40675pt x 333.04425pt>
+File: images/list_bill.png Graphic file (type png)
+<use images/list_bill.png>
+Package pdftex.def Info: images/list_bill.png  used on input line 543.
+(pdftex.def)             Requested size: 217.42265pt x 75.00285pt.
+<images/list_bill_1.png, id=1024, 936.49875pt x 367.97475pt>
+File: images/list_bill_1.png Graphic file (type png)
+<use images/list_bill_1.png>
+Package pdftex.def Info: images/list_bill_1.png  used on input line 548.
+(pdftex.def)             Requested size: 217.42265pt x 85.42972pt.
+<images/notification.png, id=1025, 948.54375pt x 327.02174pt>
+File: images/notification.png Graphic file (type png)
+<use images/notification.png>
+Package pdftex.def Info: images/notification.png  used on input line 557.
+(pdftex.def)             Requested size: 217.42265pt x 74.95892pt.
+<images/notification1.png, id=1026, 954.56625pt x 359.54324pt>
+File: images/notification1.png Graphic file (type png)
+<use images/notification1.png>
+Package pdftex.def Info: images/notification1.png  used on input line 562.
+(pdftex.def)             Requested size: 217.42265pt x 81.89221pt.
+ [68
+
+ <./images/list_bill.png> <./images/list_bill_1.png> <./images/notification.png> <./images/notification1.png>]) [69]
+\openout2 = `chapters/acknowledgement.aux'.
+
+ (chapters/acknowledgement.tex) [70
+
+
+
+
+]
+\openout2 = `chapters/references.aux'.
+
+ (chapters/references.tex) [71
+
+
+
+
+] (main.aux (chapters/executive_summary.aux) (chapters/introduction.aux) (chapters/project_management.aux) (chapters/requirement_specifications.aux) (chapters/architecture.aux) (chapters/design.aux) (chapters/testing.aux) (chapters/acknowledgement.aux) (chapters/references.aux))
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: E3364A79028A630695F59B3EAB58C8E9;14900.
+ ) 
+Here is how much of TeX's memory you used:
+ 13379 strings out of 467871
+ 221409 string characters out of 5418860
+ 640518 words of memory out of 5000000
+ 41710 multiletter control sequences out of 15000+600000
+ 648828 words of font info for 95 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 75i,16n,84p,1432b,570s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0800.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\User\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb>
+Output written on main.pdf (73 pages, 8234864 bytes).
+PDF statistics:
+ 1749 PDF objects out of 2073 (max. 8388607)
+ 322 named destinations out of 1000 (max. 500000)
+ 900 words of extra memory for PDF output out of 10000 (max. 10000000)
+

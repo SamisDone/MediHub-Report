@@ -23,6 +23,7 @@
 \usepackage{enumitem}           % REQUIRED: For better list spacing
 \usepackage{float}
 \usepackage{subcaption}
+\usepackage{hyperref}            % REQUIRED: For URLs and hyperlinks
 
 % Set margins
 \geometry{left=1in, right=1in, top=1in, bottom=1in}
@@ -67,7 +68,7 @@
         \vspace{0.5cm}
         \large{\color{MidnightBlue} \textbf{Course: CSE-356} }
         \vspace{1cm}
-        \begin{figure}[h!]
+        \begin{figure}[htbp]
             \centering
             \includegraphics[width=0.35\textwidth]{images/logo.png} 
             \label{fig:cuet_logo}
@@ -79,7 +80,7 @@
         \vspace{0.1cm}
         \par\noindent{\color{Goldenrod}\rule{0.9\textwidth}{2pt}\\}
         \vspace{0.3cm}
-        \large{\textbf{Stakeholder: \clientName}}
+        \large{\textbf{Stakeholder: \clientName}}\\
         \vspace{1 cm}
         \Large{\color{ForestGreen}{\textbf{Team Members}}\\}
         {\par\noindent\color{ForestGreen}\rule{0.4\textwidth}{0.9pt}}\\
@@ -103,15 +104,16 @@
     \end{center}
     \begin{table}[ht]
         \centering
-        \setlength{\tabcolsep}{3pt}
+        \setlength{\tabcolsep}{2pt}
         \renewcommand{\arraystretch}{1.5}
-        \begin{tabular}{|C{2.5cm}|C{2.5cm}|C{1.8cm}|C{3cm}|C{2.5cm}|C{2cm}|C{1.5cm}|}
+        \scriptsize
+        \begin{tabular}{|C{1.3cm}|C{1.5cm}|C{1.2cm}|C{3.2cm}|C{1.8cm}|C{1.2cm}|C{0.8cm}|}
             \hline
-            \textbf{Photo} & \textbf{Name} & \textbf{ID} & \textbf{Email} & \textbf{Contact NO.} & \textbf{Total Credit Passed} & \textbf{CGPA acquired} \\ 
+            \textbf{Photo} & \textbf{Name} & \textbf{ID} & \textbf{Email} & \textbf{Contact NO.} & \textbf{Total Credit} & \textbf{CGPA} \\ 
             \hline
-            \includegraphics[width=2cm]{images/member1.png} & \authorA & \IDA & u\IDA@ student.cuet.ac.bd & \phoneA & \passedCreditA & \cgpaA \\ \hline
-            \includegraphics[width=2cm]{images/member2.jpeg} & \authorB & \IDB & u\IDB@ student.cuet.ac.bd & \phoneB & \passedCreditB & \cgpaB \\ \hline
-            \includegraphics[width=2cm]{images/member3.png} & \authorC & \IDC & u\IDC@ student.cuet.ac.bd & \phoneC & \passedCreditC & \cgpaC \\ \hline
+            \includegraphics[width=1.3cm]{images/member1.png} & \authorA & \IDA & u\IDA @student.cuet.ac.bd & \phoneA & \passedCreditA & \cgpaA \\ \hline
+            \includegraphics[width=1.3cm]{images/member2.jpeg} & \authorB & \IDB & u\IDB @student.cuet.ac.bd & \phoneB & \passedCreditB & \cgpaB \\ \hline
+            \includegraphics[width=1.3cm]{images/member3.png} & \authorC & \IDC & u\IDC @student.cuet.ac.bd & \phoneC & \passedCreditC & \cgpaC \\ \hline
         \end{tabular}
     \end{table}
 \end{titlepage}
@@ -134,7 +136,6 @@
 \include{chapters/architecture}
 \include{chapters/design}
 \include{chapters/testing}
-
 \include{chapters/acknowledgement}
 \include{chapters/references}
 
